@@ -87,10 +87,8 @@
             <input type="checkbox" class="rounded text-light-primary-container">
             <span>Keep me signed in</span>
           </label>
-          <button type="button" id="forgot-btn" class="font-headline font-semibold text-light-primary hover:underline">Forgot Password?</button>
+          <a href="forgot-password.html" class="font-headline font-semibold text-light-primary hover:underline">Forgot Password?</a>
         </div>
-
-        <p id="forgot-msg" class="hidden text-sm text-light-on-surface-variant bg-hero-tint rounded-xl px-4 py-3">Password reset will be available here soon.</p>
 
         <button type="submit" class="w-full py-3 rounded-full bg-light-primary-container text-light-on-primary-container font-headline text-sm font-semibold hover:bg-light-primary transition-colors mt-2">
           Login
@@ -121,10 +119,6 @@
         btn.querySelector('span').textContent = isPwd ? 'visibility_off' : 'visibility';
       });
     }
-
-    document.getElementById('forgot-btn').addEventListener('click', function () {
-      document.getElementById('forgot-msg').classList.remove('hidden');
-    });
   </script>
 
 </body>
