@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="en"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Login &amp; Sign Up — Apala Learning</title>
+  <title>Welcome to Apala Learning</title>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
 globalThis.tailwind = globalThis.tailwind || {};
@@ -161,128 +161,71 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
   <style>
     .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
-    [hidden] { display: none !important; }
   </style>
 </head>
 <body class="min-h-[1024px] flex flex-col bg-hero-tint text-light-on-surface font-body antialiased" data-stitch-vh="min-h-[1024px]===min-h-screen">
 
   <header class="bg-light-surface border-b border-light-surface-variant">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-      <a href="../homepage/Homepage.html" class="flex items-center gap-2.5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="Welcome.html" class="flex items-center gap-2.5 shrink-0">
         <svg class="w-8 h-8 text-light-primary-container" viewBox="0 0 32 32" fill="none" aria-hidden="true">
           <path d="M4 7.5C4 6.4 4.9 5.5 6 5.5H13.5C14.9 5.5 16 6.6 16 8V25.5C15 24.5 13.7 24 12.2 24H6C4.9 24 4 23.1 4 22V7.5Z" fill="currentColor"></path>
           <path d="M28 7.5C28 6.4 27.1 5.5 26 5.5H18.5C17.1 5.5 16 6.6 16 8V25.5C17 24.5 18.3 24 19.8 24H26C27.1 24 28 23.1 28 22V7.5Z" fill="#09214D"></path>
           <path d="M7.5 10H12.5M7.5 14H12.5M19.5 10H24.5M19.5 14H24.5" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round"></path>
         </svg>
-        <span class="font-headline text-title-lg text-navy">Apala Learning</span>
+        <span data-design-text-token="title-lg" class="font-headline text-title-lg text-navy">Apala Learning</span>
       </a>
-      <a href="../homepage/Homepage.html" class="inline-flex items-center gap-1.5 font-label text-label-lg text-light-primary hover:underline">
-        <span class="material-symbols-outlined text-[18px]">arrow_back</span>
-        <span>Back to Home</span>
-      </a>
+
+      <div class="flex items-center gap-3">
+        <a href="StudentLogin.html" class="font-label text-label-lg text-light-primary hover:underline">Explore Homepage</a>
+      </div>
     </div>
   </header>
 
   <main class="flex-1 flex items-center justify-center px-4 py-12">
-    <div class="w-full max-w-md bg-light-surface rounded-xl border border-light-surface-variant shadow-md p-6 sm:p-8 flex flex-col gap-6">
-      <div class="text-center flex flex-col gap-1">
-        <h1 class="font-headline text-headline-md text-navy">Welcome to Apala Learning</h1>
-        <p class="font-body text-body-md text-light-on-surface-variant">Sign in with your mobile number or create a student account.</p>
+    <div class="w-full max-w-lg bg-light-surface rounded-lg border border-light-surface-variant shadow-md p-8 sm:p-10 flex flex-col items-center text-center gap-6">
+      <!-- Brand Mark -->
+      <div class="w-16 h-16 rounded-full bg-hero-tint text-light-primary-container flex items-center justify-center">
+        <svg class="w-9 h-9 text-light-primary-container" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path d="M4 7.5C4 6.4 4.9 5.5 6 5.5H13.5C14.9 5.5 16 6.6 16 8V25.5C15 24.5 13.7 24 12.2 24H6C4.9 24 4 23.1 4 22V7.5Z" fill="currentColor"></path>
+          <path d="M28 7.5C28 6.4 27.1 5.5 26 5.5H18.5C17.1 5.5 16 6.6 16 8V25.5C17 24.5 18.3 24 19.8 24H26C27.1 24 28 23.1 28 22V7.5Z" fill="#09214D"></path>
+          <path d="M7.5 10H12.5M7.5 14H12.5M19.5 10H24.5M19.5 14H24.5" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round"></path>
+        </svg>
       </div>
 
-      <!-- Mode Switcher Tabs -->
-      <div role="tablist" class="grid grid-cols-2 gap-2 p-1 rounded-lg bg-light-surface-container border border-light-surface-variant">
-        <button id="tab-login" type="button" class="auth-tab py-2 rounded-md bg-light-primary-container text-light-on-primary-container font-label text-label-lg">Student Login</button>
-        <button id="tab-signup" type="button" class="auth-tab py-2 rounded-md text-light-on-surface-variant font-label text-label-lg">Sign Up</button>
+      <div class="flex flex-col gap-2">
+        <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile sm:text-headline-lg text-navy">Welcome to Apala Learning</h1>
+        <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-md text-pretty">
+          Learn anytime, anywhere with structured Class 8, 9 &amp; 10 school courses and competitive exam preparation.
+        </p>
       </div>
 
-      <!-- Login Form -->
-      <form id="form-login" action="../student-dashboard/StudentDashboard.html" class="flex flex-col gap-4">
-        <label class="flex flex-col gap-1.5">
-          <span class="font-label text-label-md text-navy">Mobile Number</span>
-          <div class="relative flex items-center">
-            <span class="material-symbols-outlined absolute left-3.5 text-light-on-surface-variant text-[20px]">smartphone</span>
-            <input type="tel" required placeholder="+91 98765 43210" inputmode="numeric" class="w-full rounded-md border border-light-outline-variant pl-11 pr-4 py-2.5 font-body text-body-md text-navy">
-          </div>
-        </label>
+      <!-- Primary Auth Actions -->
+      <div class="w-full flex flex-col sm:flex-row items-stretch gap-3.5 pt-2">
+        <a href="StudentRegistration.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="flex-1 inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-lg hover:bg-light-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">person_add</span>
+          <span data-design-text-token="label-lg">Sign Up</span>
+        </a>
 
-        <label class="flex flex-col gap-1.5">
-          <span class="font-label text-label-md text-navy">Password</span>
-          <div class="relative flex items-center">
-            <span class="material-symbols-outlined absolute left-3.5 text-light-on-surface-variant text-[20px]">lock</span>
-            <input type="password" required placeholder="Enter your password" class="w-full rounded-md border border-light-outline-variant pl-11 pr-4 py-2.5 font-body text-body-md text-navy">
-          </div>
-        </label>
+        <a href="StudentLogin.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="flex-1 inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full border border-light-primary text-light-primary bg-light-surface font-label text-label-lg hover:bg-hero-tint transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">login</span>
+          <span data-design-text-token="label-lg">Login</span>
+        </a>
+      </div>
 
-        <div class="flex items-center justify-between text-body-sm">
-          <label class="flex items-center gap-2 text-light-on-surface-variant"><input type="checkbox" class="rounded text-light-primary-container"> Keep me signed in</label>
-          <a href="#forgot" class="font-label text-label-md text-light-primary hover:underline">Forgot Password?</a>
-        </div>
-
-        <button type="submit" class="w-full py-3 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-lg hover:bg-light-primary mt-2">Login to Dashboard</button>
-      </form>
-
-      <!-- Sign Up Form -->
-      <form id="form-signup" hidden action="../student-dashboard/StudentDashboard.html" class="flex flex-col gap-4">
-        <label class="flex flex-col gap-1.5">
-          <span class="font-label text-label-md text-navy">Student Full Name</span>
-          <input type="text" required placeholder="e.g. Aarav Sharma" class="w-full rounded-md border border-light-outline-variant px-4 py-2.5 font-body text-body-md text-navy">
-        </label>
-
-        <label class="flex flex-col gap-1.5">
-          <span class="font-label text-label-md text-navy">Mobile Number</span>
-          <input type="tel" required placeholder="+91 98765 43210" inputmode="numeric" class="w-full rounded-md border border-light-outline-variant px-4 py-2.5 font-body text-body-md text-navy">
-        </label>
-
-        <label class="flex flex-col gap-1.5">
-          <span class="font-label text-label-md text-navy">Select Class / Goal</span>
-          <select class="w-full rounded-md border border-light-outline-variant px-4 py-2.5 font-body text-body-md text-navy">
-            <option>Class 8 (School Education)</option>
-            <option>Class 9 (School Education)</option>
-            <option>Class 10 (Board Exam)</option>
-            <option>Competitive Exams (SSC / Banking / Railway)</option>
-          </select>
-        </label>
-
-        <label class="flex flex-col gap-1.5">
-          <span class="font-label text-label-md text-navy">Create Password</span>
-          <input type="password" required placeholder="Minimum 6 characters" class="w-full rounded-md border border-light-outline-variant px-4 py-2.5 font-body text-body-md text-navy">
-        </label>
-
-        <button type="submit" class="w-full py-3 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-lg hover:bg-light-primary mt-2">Create Student Account</button>
-      </form>
+      <div class="w-full pt-4 border-t border-light-surface-variant flex flex-wrap items-center justify-center gap-6 font-body text-body-sm text-light-on-surface-variant">
+        <span class="inline-flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-light-primary">school</span>Class 8, 9 &amp; 10</span>
+        <span class="inline-flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-competitive">emoji_events</span>SSC, Banking &amp; Railway</span>
+      </div>
     </div>
   </main>
 
-  <script>
-    const tabLogin = document.getElementById('tab-login');
-    const tabSignup = document.getElementById('tab-signup');
-    const formLogin = document.getElementById('form-login');
-    const formSignup = document.getElementById('form-signup');
-
-    function setMode(mode) {
-      if (mode === 'signup') {
-        tabSignup.classList.add('bg-light-primary-container', 'text-light-on-primary-container');
-        tabSignup.classList.remove('text-light-on-surface-variant');
-        tabLogin.classList.remove('bg-light-primary-container', 'text-light-on-primary-container');
-        tabLogin.classList.add('text-light-on-surface-variant');
-        formLogin.setAttribute('hidden', '');
-        formSignup.removeAttribute('hidden');
-      } else {
-        tabLogin.classList.add('bg-light-primary-container', 'text-light-on-primary-container');
-        tabLogin.classList.remove('text-light-on-surface-variant');
-        tabSignup.classList.remove('bg-light-primary-container', 'text-light-on-primary-container');
-        tabSignup.classList.add('text-light-on-surface-variant');
-        formSignup.setAttribute('hidden', '');
-        formLogin.removeAttribute('hidden');
-      }
-    }
-
-    tabLogin.addEventListener('click', () => setMode('login'));
-    tabSignup.addEventListener('click', () => setMode('signup'));
-    const urlMode = new URLSearchParams(window.location.search).get('mode');
-    if (urlMode === 'signup') setMode('signup');
-  </script>
+  <footer class="bg-navy text-on-navy py-5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2 font-body text-body-sm text-light-inverse-on-surface">
+      <span>© 2026 Apala Learning. All Rights Reserved.</span>
+      <span>Learn Anytime, Anywhere</span>
+    </div>
+  </footer>
 
 
 </body></html>
