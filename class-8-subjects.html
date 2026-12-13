@@ -1,1 +1,361 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Class 8 Subjects — Apala Learning</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy': '#09214D',
+        'on-navy': '#FFFFFF',
+        'hero-tint': '#EBF3FE',
+        'competitive': '#6616D7',
+        'competitive-tint': '#F7EDFF',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#004BB5',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1D63DC',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#4A5D8C',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DAE2FF',
+        'light-on-secondary-container': '#001946',
+        'light-tertiary': '#6616D7',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#F7EDFF',
+        'light-on-tertiary-container': '#25005A',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7F9FB',
+        'light-on-background': '#09214D',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#E6E8EA',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F9FB',
+        'light-surface-container': '#EFF3FA',
+        'light-surface-container-high': '#E6ECF7',
+        'light-surface-container-highest': '#DCE4F2',
+        'light-on-surface': '#09214D',
+        'light-surface-variant': '#DFE2F3',
+        'light-on-surface-variant': '#424654',
+        'light-outline': '#737785',
+        'light-outline-variant': '#C2C6D6',
+        'light-inverse-surface': '#09214D',
+        'light-inverse-on-surface': '#EFF1F3',
+        'light-inverse-primary': '#B1C5FF',
+        'light-shadow': '#09214D',
+        'light-scrim': '#000000',
+        'dark-primary': '#B1C5FF',
+        'dark-on-primary': '#002C71',
+        'dark-primary-container': '#1D63DC',
+        'dark-on-primary-container': '#E6EAFF',
+        'dark-secondary': '#B2C6FB',
+        'dark-on-secondary': '#1A2F5B',
+        'dark-secondary-container': '#344876',
+        'dark-on-secondary-container': '#DAE2FF',
+        'dark-tertiary': '#D2BBFF',
+        'dark-on-tertiary': '#3F008E',
+        'dark-tertiary-container': '#5A00C6',
+        'dark-on-tertiary-container': '#F1E6FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0B1324',
+        'dark-on-background': '#E6ECF7',
+        'dark-surface': '#101B33',
+        'dark-surface-dim': '#0B1324',
+        'dark-surface-bright': '#1D2B4A',
+        'dark-surface-container-lowest': '#080E1C',
+        'dark-surface-container-low': '#13203B',
+        'dark-surface-container': '#182747',
+        'dark-surface-container-high': '#203258',
+        'dark-surface-container-highest': '#293E6B',
+        'dark-on-surface': '#E6ECF7',
+        'dark-surface-variant': '#2C3A57',
+        'dark-on-surface-variant': '#C2C6D6',
+        'dark-outline': '#8C909F',
+        'dark-outline-variant': '#3A496B',
+        'dark-inverse-surface': '#E6ECF7',
+        'dark-inverse-on-surface': '#09214D',
+        'dark-inverse-primary': '#004BB5',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Sans"', 'sans-serif'],
+        'headline': ['"Instrument Sans"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Alata"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600;700&amp;family=Alata&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="min-h-[1024px] flex flex-col bg-light-background text-light-on-surface font-body antialiased" data-stitch-vh="min-h-[1024px]===min-h-screen">
 
+  <header class="sticky top-0 z-40 bg-light-surface border-b border-light-surface-variant">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="../homepage/Homepage.html" class="flex items-center gap-2.5 shrink-0">
+        <svg class="w-8 h-8 text-light-primary-container" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path d="M4 7.5C4 6.4 4.9 5.5 6 5.5H13.5C14.9 5.5 16 6.6 16 8V25.5C15 24.5 13.7 24 12.2 24H6C4.9 24 4 23.1 4 22V7.5Z" fill="currentColor"></path>
+          <path d="M28 7.5C28 6.4 27.1 5.5 26 5.5H18.5C17.1 5.5 16 6.6 16 8V25.5C17 24.5 18.3 24 19.8 24H26C27.1 24 28 23.1 28 22V7.5Z" fill="#09214D"></path>
+          <path d="M7.5 10H12.5M7.5 14H12.5M19.5 10H24.5M19.5 14H24.5" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round"></path>
+        </svg>
+        <span class="font-headline text-title-lg text-navy">Apala Learning</span>
+      </a>
+      <nav aria-label="Main navigation" class="hidden md:flex items-center gap-6">
+        <a href="../homepage/Homepage.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-navy py-1">Home</a>
+        <a href="../our-courses/OurCourses.html" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary py-1">Our Courses</a>
+        <a href="../homepage/Homepage.html#why-choose" class="font-label text-label-lg text-light-on-surface-variant hover:text-navy py-1">About Us</a>
+        <a href="../homepage/Homepage.html#footer-contact" class="font-label text-label-lg text-light-on-surface-variant hover:text-navy py-1">Contact</a>
+        <a href="../student-dashboard/StudentDashboard.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-navy py-1">Dashboard</a>
+      </nav>
+      <div class="flex items-center gap-2.5 sm:gap-3">
+        <a href="../notifications/Notifications.html" aria-label="Notifications" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full text-navy hover:bg-hero-tint">
+          <span class="material-symbols-outlined">notifications</span>
+          <span class="absolute top-1 right-1 inline-flex items-center justify-center min-w-5 h-5 px-1 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm">3</span>
+        </a>
+        <a href="../login-signup/LoginSignup.html?mode=login" class="hidden sm:inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-lg hover:bg-light-primary">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">person</span>
+          <span>Login</span>
+        </a>
+        <a href="../login-signup/LoginSignup.html?mode=signup" class="hidden sm:inline-flex items-center justify-center px-4 py-2 rounded-full border border-light-primary text-light-primary bg-light-surface font-label text-label-lg hover:bg-hero-tint">
+          <span>Sign Up</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <section class="bg-hero-tint border-b border-light-surface-variant py-10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div class="flex flex-col gap-2">
+          <nav aria-label="Breadcrumb" class="flex items-center gap-2 font-label text-label-md text-light-on-surface-variant">
+            <a href="../homepage/Homepage.html" class="hover:text-light-primary">Home</a>
+            <span>/</span>
+            <a href="../school-education/SchoolEducation.html" class="hover:text-light-primary">School Education</a>
+            <span>/</span>
+            <span class="text-navy">Class 8</span>
+          </nav>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-navy">Class 8 Subjects</h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant">Select any subject to open chapter-wise lessons, PDF notes, practice questions, and quizzes.</p>
+        </div>
+        <div class="flex items-center gap-2">
+          <a href="../class-8-subjects/Class8Subjects.html" class="px-4 py-1.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md">Class 8</a>
+          <a href="../class-9-subjects/Class9Subjects.html" class="px-4 py-1.5 rounded-full bg-light-surface border border-light-surface-variant text-navy font-label text-label-md hover:border-light-primary-container">Class 9</a>
+          <a href="../class-10-subjects/Class10Subjects.html" class="px-4 py-1.5 rounded-full bg-light-surface border border-light-surface-variant text-navy font-label text-label-md hover:border-light-primary-container">Class 10</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <a href="../class-8-hindi/Class8Hindi.html" class="group bg-light-surface rounded-lg p-6 border border-light-surface-variant shadow-sm hover:border-light-primary-container hover:shadow-md transition-colors flex flex-col justify-between gap-5">
+          <div class="flex items-start justify-between gap-3">
+            <div class="w-12 h-12 rounded-lg bg-hero-tint text-light-primary-container flex items-center justify-center">
+              <span class="material-symbols-outlined">translate</span>
+            </div>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">12 Chapters</span>
+          </div>
+          <div>
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-navy">Hindi</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-1">Vasant Bhag 3 prose, poetry, and Vyakaran grammar modules.</p>
+          </div>
+          <div class="pt-3 border-t border-light-surface-variant flex items-center justify-between">
+            <span class="font-label text-label-lg text-light-primary">Open Chapters</span>
+            <span class="material-symbols-outlined text-light-primary">arrow_forward</span>
+          </div>
+        </a>
+
+        <a href="../class-8-english/Class8English.html" class="group bg-light-surface rounded-lg p-6 border border-light-surface-variant shadow-sm hover:border-light-primary-container hover:shadow-md transition-colors flex flex-col justify-between gap-5">
+          <div class="flex items-start justify-between gap-3">
+            <div class="w-12 h-12 rounded-lg bg-hero-tint text-light-primary-container flex items-center justify-center">
+              <span class="material-symbols-outlined">menu_book</span>
+            </div>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">10 Chapters</span>
+          </div>
+          <div>
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-navy">English</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-1">Honeydew &amp; It So Happened literature, comprehension, and writing.</p>
+          </div>
+          <div class="pt-3 border-t border-light-surface-variant flex items-center justify-between">
+            <span class="font-label text-label-lg text-light-primary">Open Chapters</span>
+            <span class="material-symbols-outlined text-light-primary">arrow_forward</span>
+          </div>
+        </a>
+
+        <a href="../class-8-science/Class8Science.html" class="group bg-light-surface rounded-lg p-6 border border-light-surface-variant shadow-sm hover:border-light-primary-container hover:shadow-md transition-colors flex flex-col justify-between gap-5">
+          <div class="flex items-start justify-between gap-3">
+            <div class="w-12 h-12 rounded-lg bg-hero-tint text-light-primary-container flex items-center justify-center">
+              <span class="material-symbols-outlined">science</span>
+            </div>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">13 Chapters</span>
+          </div>
+          <div>
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-navy">Science</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-1">Crop Production, Microorganisms, Force, Light &amp; Chemical Effects.</p>
+          </div>
+          <div class="pt-3 border-t border-light-surface-variant flex items-center justify-between">
+            <span class="font-label text-label-lg text-light-primary">Open Chapters</span>
+            <span class="material-symbols-outlined text-light-primary">arrow_forward</span>
+          </div>
+        </a>
+
+        <a href="../class-8-mathematics/Class8Mathematics.html" class="group bg-light-surface rounded-lg p-6 border border-light-surface-variant shadow-sm hover:border-light-primary-container hover:shadow-md transition-colors flex flex-col justify-between gap-5">
+          <div class="flex items-start justify-between gap-3">
+            <div class="w-12 h-12 rounded-lg bg-hero-tint text-light-primary-container flex items-center justify-center">
+              <span class="material-symbols-outlined">calculate</span>
+            </div>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">13 Chapters</span>
+          </div>
+          <div>
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-navy">Mathematics</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-1">Rational Numbers, Linear Equations, Mensuration &amp; Algebraic Identities.</p>
+          </div>
+          <div class="pt-3 border-t border-light-surface-variant flex items-center justify-between">
+            <span class="font-label text-label-lg text-light-primary">Open Chapters</span>
+            <span class="material-symbols-outlined text-light-primary">arrow_forward</span>
+          </div>
+        </a>
+
+        <a href="../class-8-social-science/Class8SocialScience.html" class="group bg-light-surface rounded-lg p-6 border border-light-surface-variant shadow-sm hover:border-light-primary-container hover:shadow-md transition-colors flex flex-col justify-between gap-5">
+          <div class="flex items-start justify-between gap-3">
+            <div class="w-12 h-12 rounded-lg bg-hero-tint text-light-primary-container flex items-center justify-center">
+              <span class="material-symbols-outlined">public</span>
+            </div>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">14 Chapters</span>
+          </div>
+          <div>
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-navy">Social Science</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-1">Our Pasts III History, Resources &amp; Development, and Civics.</p>
+          </div>
+          <div class="pt-3 border-t border-light-surface-variant flex items-center justify-between">
+            <span class="font-label text-label-lg text-light-primary">Open Chapters</span>
+            <span class="material-symbols-outlined text-light-primary">arrow_forward</span>
+          </div>
+        </a>
+
+        <a href="../class-8-sanskrit/Class8Sanskrit.html" class="group bg-light-surface rounded-lg p-6 border border-light-surface-variant shadow-sm hover:border-light-primary-container hover:shadow-md transition-colors flex flex-col justify-between gap-5">
+          <div class="flex items-start justify-between gap-3">
+            <div class="w-12 h-12 rounded-lg bg-hero-tint text-light-primary-container flex items-center justify-center">
+              <span class="material-symbols-outlined">auto_stories</span>
+            </div>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">10 Chapters</span>
+          </div>
+          <div>
+            <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-navy">Sanskrit</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-1">Ruchira Bhag 3 shlokas, translation notes, and Sandhi-Samas grammar.</p>
+          </div>
+          <div class="pt-3 border-t border-light-surface-variant flex items-center justify-between">
+            <span class="font-label text-label-lg text-light-primary">Open Chapters</span>
+            <span class="material-symbols-outlined text-light-primary">arrow_forward</span>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-navy text-on-navy mt-auto">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+      <div class="md:col-span-4 flex flex-col gap-2">
+        <span class="font-headline text-title-lg text-on-navy">Apala Learning</span>
+        <p class="font-body text-body-sm text-light-inverse-primary">Learn Anytime, Anywhere</p>
+      </div>
+      <div class="md:col-span-3 flex flex-col gap-2">
+        <h3 class="font-label text-label-lg text-on-navy">Quick Links</h3>
+        <div class="flex flex-col gap-1.5 font-body text-body-sm text-light-inverse-on-surface">
+          <a href="../homepage/Homepage.html" class="hover:underline">Home</a>
+          <a href="../our-courses/OurCourses.html" class="hover:underline">Our Courses</a>
+          <a href="../school-education/SchoolEducation.html" class="hover:underline">School Education</a>
+          <a href="../student-dashboard/StudentDashboard.html" class="hover:underline">Student Dashboard</a>
+        </div>
+      </div>
+      <div class="md:col-span-3 flex flex-col gap-3">
+        <h3 class="font-label text-label-lg text-on-navy">Follow Us</h3>
+        <div class="flex items-center gap-3">
+          <a href="#youtube" aria-label="YouTube" class="w-9 h-9 rounded-full bg-light-primary-container text-on-navy flex items-center justify-center"><span class="material-symbols-outlined text-[18px]">smart_display</span></a>
+          <a href="#telegram" aria-label="Telegram" class="w-9 h-9 rounded-full bg-light-primary-container text-on-navy flex items-center justify-center"><span class="material-symbols-outlined text-[18px]">send</span></a>
+          <a href="#facebook" aria-label="Facebook" class="w-9 h-9 rounded-full bg-light-primary-container text-on-navy flex items-center justify-center"><span class="material-symbols-outlined text-[18px]">public</span></a>
+        </div>
+      </div>
+      <div class="md:col-span-2 md:border-l md:border-light-secondary md:pl-6 flex flex-col gap-1 font-body text-body-sm text-light-inverse-on-surface">
+        <span>© 2026 Apala Learning.</span>
+        <span>All Rights Reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+
+</body></html>
