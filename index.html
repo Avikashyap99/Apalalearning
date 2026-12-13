@@ -33,17 +33,13 @@
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
   <style>
     .material-symbols-outlined { display:inline-block; width:1em; height:1em; line-height:1; overflow:hidden; white-space:nowrap; vertical-align:middle; }
-    .view { display:none; }
-    .view:target { display:flex; }
-    #welcome { display:flex; }
-    body:has(.view:target) #welcome { display:none; }
   </style>
 </head>
 <body class="min-h-screen flex flex-col bg-hero-tint text-light-on-surface font-body antialiased">
 
   <header class="bg-light-surface border-b border-light-surface-variant">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
-      <a href="#top" class="flex items-center gap-2.5 shrink-0">
+      <a href="index.html" class="flex items-center gap-2.5 shrink-0">
         <svg class="w-8 h-8 text-light-primary-container" viewBox="0 0 32 32" fill="none" aria-hidden="true">
           <path d="M4 7.5C4 6.4 4.9 5.5 6 5.5H13.5C14.9 5.5 16 6.6 16 8V25.5C15 24.5 13.7 24 12.2 24H6C4.9 24 4 23.1 4 22V7.5Z" fill="currentColor"/>
           <path d="M28 7.5C28 6.4 27.1 5.5 26 5.5H18.5C17.1 5.5 16 6.6 16 8V25.5C17 24.5 18.3 24 19.8 24H26C27.1 24 28 23.1 28 22V7.5Z" fill="#09214D"/>
@@ -51,14 +47,12 @@
         </svg>
         <span class="font-headline text-xl font-bold text-navy">Apala Learning</span>
       </a>
-      <a href="#homepage" class="font-headline text-sm font-semibold text-light-primary hover:underline">Explore Homepage</a>
+      <a href="index.html" class="font-headline text-sm font-semibold text-light-primary hover:underline">Explore Homepage</a>
     </div>
   </header>
 
-  <main id="top" class="flex-1 flex items-center justify-center px-4 py-12">
-
-    <!-- Welcome card -->
-    <div id="welcome" class="w-full max-w-lg bg-light-surface rounded-2xl border border-light-surface-variant shadow-md p-8 sm:p-10 flex-col items-center text-center gap-6">
+  <main class="flex-1 flex items-center justify-center px-4 py-12">
+    <div class="w-full max-w-lg bg-light-surface rounded-2xl border border-light-surface-variant shadow-md p-8 sm:p-10 flex flex-col items-center text-center gap-6">
       <div class="w-16 h-16 rounded-full bg-hero-tint text-light-primary-container flex items-center justify-center">
         <span class="material-symbols-outlined text-[36px]">menu_book</span>
       </div>
@@ -67,10 +61,10 @@
         <p class="text-base text-light-on-surface-variant max-w-md">Learn anytime, anywhere with structured Class 8, 9 &amp; 10 school courses and competitive exam preparation.</p>
       </div>
       <div class="w-full flex flex-col sm:flex-row items-stretch gap-3.5 pt-2">
-        <a href="#signup" class="flex-1 inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-light-primary-container text-light-on-primary-container font-headline text-sm font-semibold hover:bg-light-primary transition-colors">
+        <a href="register.html" class="flex-1 inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-light-primary-container text-light-on-primary-container font-headline text-sm font-semibold hover:bg-light-primary transition-colors">
           <span class="material-symbols-outlined text-[18px]">person_add</span>Sign Up
         </a>
-        <a href="#login" class="flex-1 inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full border border-light-primary text-light-primary bg-light-surface font-headline text-sm font-semibold hover:bg-hero-tint transition-colors">
+        <a href="login.html" class="flex-1 inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full border border-light-primary text-light-primary bg-light-surface font-headline text-sm font-semibold hover:bg-hero-tint transition-colors">
           <span class="material-symbols-outlined text-[18px]">login</span>Login
         </a>
       </div>
@@ -79,28 +73,6 @@
         <span class="inline-flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px] text-competitive">emoji_events</span>SSC, Banking &amp; Railway</span>
       </div>
     </div>
-
-    <!-- Sign Up -->
-    <div id="signup" class="view w-full max-w-lg bg-light-surface rounded-2xl border border-light-surface-variant shadow-md p-8 flex-col items-center text-center gap-4">
-      <h2 class="font-headline text-2xl font-bold text-navy">Sign Up</h2>
-      <p class="text-light-on-surface-variant">Student registration will be available here soon.</p>
-      <a href="#top" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-light-primary-container text-light-on-primary-container font-headline text-sm font-semibold hover:bg-light-primary">Back</a>
-    </div>
-
-    <!-- Login -->
-    <div id="login" class="view w-full max-w-lg bg-light-surface rounded-2xl border border-light-surface-variant shadow-md p-8 flex-col items-center text-center gap-4">
-      <h2 class="font-headline text-2xl font-bold text-navy">Login</h2>
-      <p class="text-light-on-surface-variant">Student login will be available here soon.</p>
-      <a href="#top" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-light-primary-container text-light-on-primary-container font-headline text-sm font-semibold hover:bg-light-primary">Back</a>
-    </div>
-
-    <!-- Homepage -->
-    <div id="homepage" class="view w-full max-w-lg bg-light-surface rounded-2xl border border-light-surface-variant shadow-md p-8 flex-col items-center text-center gap-4">
-      <h2 class="font-headline text-2xl font-bold text-navy">Explore Apala Learning</h2>
-      <p class="text-light-on-surface-variant">Class 8, 9 and 10 courses, plus SSC, Banking and Railway exam preparation.</p>
-      <a href="#top" class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-light-primary-container text-light-on-primary-container font-headline text-sm font-semibold hover:bg-light-primary">Back</a>
-    </div>
-
   </main>
 
   <footer class="bg-navy text-white py-5">
