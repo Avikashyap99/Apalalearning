@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="en"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Student Login — Apala Learning</title>
+  <title>Student Registration — Apala Learning</title>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
 globalThis.tailwind = globalThis.tailwind || {};
@@ -157,8 +157,8 @@ globalThis.tailwind.config = {
 };
 if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 </script>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600;700&amp;family=Alata&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600;700&family=Alata&family=Source+Code+Pro:wght@500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
   <style>
     .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
   </style>
@@ -167,7 +167,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
   <header class="bg-light-surface border-b border-light-surface-variant">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
-      <a href="Welcome.html" class="flex items-center gap-2.5 shrink-0">
+      <a href="welcome_apala_learning.html" class="flex items-center gap-2.5 shrink-0">
         <svg class="w-8 h-8 text-light-primary-container" viewBox="0 0 32 32" fill="none" aria-hidden="true">
           <path d="M4 7.5C4 6.4 4.9 5.5 6 5.5H13.5C14.9 5.5 16 6.6 16 8V25.5C15 24.5 13.7 24 12.2 24H6C4.9 24 4 23.1 4 22V7.5Z" fill="currentColor"></path>
           <path d="M28 7.5C28 6.4 27.1 5.5 26 5.5H18.5C17.1 5.5 16 6.6 16 8V25.5C17 24.5 18.3 24 19.8 24H26C27.1 24 28 23.1 28 22V7.5Z" fill="#09214D"></path>
@@ -175,21 +175,29 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </svg>
         <span data-design-text-token="title-lg" class="font-headline text-title-lg text-navy">Apala Learning</span>
       </a>
-      <a href="Welcome.html" class="inline-flex items-center gap-1.5 font-label text-label-lg text-light-primary hover:underline">
+      <a href="welcome_apala_learning.html" class="inline-flex items-center gap-1.5 font-label text-label-lg text-light-primary hover:underline">
         <span class="material-symbols-outlined text-[18px]">arrow_back</span>
         <span>Back to Welcome</span>
       </a>
     </div>
   </header>
 
-  <main class="flex-1 flex items-center justify-center px-4 py-12">
+  <main class="flex-1 flex items-center justify-center px-4 py-10">
     <div class="w-full max-w-md bg-light-surface rounded-lg border border-light-surface-variant shadow-md p-6 sm:p-8 flex flex-col gap-6">
       <div class="text-center flex flex-col gap-1">
-        <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-navy">Student Login</h1>
-        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Sign in with your registered mobile number and password.</p>
+        <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-navy">Student Registration</h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Create your Apala Learning account with your mobile number and password.</p>
       </div>
 
-      <form action="Homepage.html" class="flex flex-col gap-4">
+      <form action="homepage.html" class="flex flex-col gap-4">
+        <label class="flex flex-col gap-1.5">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-navy">Student Full Name</span>
+          <div class="relative flex items-center">
+            <span class="material-symbols-outlined absolute left-3.5 text-light-on-surface-variant text-[20px]" aria-hidden="true">person</span>
+            <input type="text" required placeholder="Enter your full name" class="w-full rounded-md border border-light-outline-variant bg-light-surface pl-11 pr-4 py-2.5 font-body text-body-md text-navy placeholder:text-light-on-surface-variant focus:border-light-primary-container focus:ring-2 focus:ring-light-primary-container/20 outline-none">
+          </div>
+        </label>
+
         <label class="flex flex-col gap-1.5">
           <span data-design-text-token="label-md" class="font-label text-label-md text-navy">Mobile Number</span>
           <div class="relative flex items-center">
@@ -199,47 +207,107 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </label>
 
         <label class="flex flex-col gap-1.5">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-navy">Class / Exam Goal</span>
+          <select class="w-full rounded-md border border-light-outline-variant bg-light-surface px-4 py-2.5 font-body text-body-md text-navy focus:border-light-primary-container focus:ring-2 focus:ring-light-primary-container/20 outline-none">
+            <option>Class 8 (School Education)</option>
+            <option>Class 9 (School Education)</option>
+            <option>Class 10 (Board Exam)</option>
+            <option>Competitive Exams (SSC, Banking, Railway)</option>
+          </select>
+        </label>
+
+        <label class="flex flex-col gap-1.5">
           <span data-design-text-token="label-md" class="font-label text-label-md text-navy">Password</span>
           <div class="relative flex items-center">
             <span class="material-symbols-outlined absolute left-3.5 text-light-on-surface-variant text-[20px]" aria-hidden="true">lock</span>
-            <input id="login-password" type="password" required placeholder="Enter your password" autocomplete="current-password" class="w-full rounded-md border border-light-outline-variant bg-light-surface pl-11 pr-11 py-2.5 font-body text-body-md text-navy placeholder:text-light-on-surface-variant focus:border-light-primary-container focus:ring-2 focus:ring-light-primary-container/20 outline-none">
-            <button type="button" id="toggle-login-pwd" aria-label="Show password" class="absolute right-3 text-light-on-surface-variant hover:text-navy">
+            <input id="reg-password" type="password" required placeholder="Create a password" autocomplete="new-password" class="w-full rounded-md border border-light-outline-variant bg-light-surface pl-11 pr-11 py-2.5 font-body text-body-md text-navy placeholder:text-light-on-surface-variant focus:border-light-primary-container focus:ring-2 focus:ring-light-primary-container/20 outline-none">
+            <button type="button" data-toggle-pwd="reg-password" aria-label="Show password" class="absolute right-3 text-light-on-surface-variant hover:text-navy">
               <span class="material-symbols-outlined text-[20px]">visibility</span>
             </button>
           </div>
         </label>
 
-        <div class="flex items-center justify-between text-body-sm">
-          <label class="flex items-center gap-2 text-light-on-surface-variant cursor-pointer">
-            <input type="checkbox" class="rounded text-light-primary-container">
-            <span>Keep me signed in</span>
-          </label>
-          <a href="ForgotPassword.html" class="font-label text-label-md text-light-primary hover:underline">Forgot Password?</a>
-        </div>
+        <label class="flex flex-col gap-1.5">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-navy">Confirm Password</span>
+          <div class="relative flex items-center">
+            <span class="material-symbols-outlined absolute left-3.5 text-light-on-surface-variant text-[20px]" aria-hidden="true">lock</span>
+            <input id="reg-confirm" type="password" required placeholder="Re-enter your password" autocomplete="new-password" class="w-full rounded-md border border-light-outline-variant bg-light-surface pl-11 pr-11 py-2.5 font-body text-body-md text-navy placeholder:text-light-on-surface-variant focus:border-light-primary-container focus:ring-2 focus:ring-light-primary-container/20 outline-none">
+            <button type="button" data-toggle-pwd="reg-confirm" aria-label="Show password" class="absolute right-3 text-light-on-surface-variant hover:text-navy">
+              <span class="material-symbols-outlined text-[20px]">visibility</span>
+            </button>
+          </div>
+        </label>
 
         <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full py-3 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-lg hover:bg-light-primary transition-colors duration-state-change mt-2">
-          <span data-design-text-token="label-lg">Login</span>
+          <span data-design-text-token="label-lg">Create Student Account</span>
         </button>
       </form>
 
       <div class="pt-4 border-t border-light-surface-variant text-center font-body text-body-md text-light-on-surface-variant">
-        New to Apala Learning?
-        <a href="StudentRegistration.html" class="font-label text-label-lg text-light-primary hover:underline ml-1">Sign Up</a>
+        Already have an account?
+        <a href="student_login.html" class="font-label text-label-lg text-light-primary hover:underline ml-1">Login</a>
       </div>
     </div>
   </main>
 
   <script>
-    const btn = document.getElementById('toggle-login-pwd');
-    const pwd = document.getElementById('login-password');
-    if (btn && pwd) {
+    document.querySelectorAll('[data-toggle-pwd]').forEach(btn => {
       btn.addEventListener('click', () => {
-        const isPwd = pwd.type === 'password';
-        pwd.type = isPwd ? 'text' : 'password';
+        const input = document.getElementById(btn.dataset.togglePwd);
+        if (!input) return;
+        const isPwd = input.type === 'password';
+        input.type = isPwd ? 'text' : 'password';
         btn.querySelector('span').textContent = isPwd ? 'visibility_off' : 'visibility';
       });
-    }
+    });
   </script>
 
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-app.js";
+    import { getAuth, createUserWithEmailAndPassword } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-auth.js";
+    import { getFirestore, doc, setDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore.js";
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyBh4iqrfsOBjTMYEOmdFjeh1bOzQ0tPo44",
+      authDomain: "apala-learning.firebaseapp.com",
+      projectId: "apala-learning",
+      storageBucket: "apala-learning.firebasestorage.app",
+      messagingSenderId: "924916198212",
+      appId: "1:924916198212:web:576ca2b440a9dce9704511"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const auth = getAuth(app);
+    const db = getFirestore(app);
+
+    const form = document.querySelector('form');
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const inputs = form.querySelectorAll('input');
+      const name = inputs[0].value.trim();
+      const mobile = inputs[1].value.replace(/\D/g, '');
+      const goal = form.querySelector('select').value;
+      const password = inputs[2].value;
+      const confirm = inputs[3].value;
+
+      if (mobile.length < 10) { alert('Please enter a valid mobile number.'); return; }
+      if (password.length < 6) { alert('Password must be at least 6 characters.'); return; }
+      if (password !== confirm) { alert('Passwords do not match.'); return; }
+
+      try {
+        const cred = await createUserWithEmailAndPassword(auth, mobile + '@apala.app', password);
+        await setDoc(doc(db, 'users', cred.user.uid), {
+          name: name, mobile: mobile, goal: goal, createdAt: serverTimestamp()
+        });
+        window.location.href = 'homepage.html';
+      } catch (err) {
+        if (err.code === 'auth/email-already-in-use') {
+          alert('This mobile number is already registered. Please login.');
+        } else {
+          alert('Registration failed: ' + err.message);
+        }
+      }
+    });
+  </script>
 
 </body></html>
