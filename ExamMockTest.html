@@ -1,0 +1,491 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Full-Length Mock Test — Apala Learning</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy': '#09214D',
+        'on-navy': '#FFFFFF',
+        'hero-tint': '#EBF3FE',
+        'competitive': '#6616D7',
+        'competitive-tint': '#F7EDFF',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#004BB5',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1D63DC',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#4A5D8C',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DAE2FF',
+        'light-on-secondary-container': '#001946',
+        'light-tertiary': '#6616D7',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#F7EDFF',
+        'light-on-tertiary-container': '#25005A',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7F9FB',
+        'light-on-background': '#09214D',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#E6E8EA',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F9FB',
+        'light-surface-container': '#EFF3FA',
+        'light-surface-container-high': '#E6ECF7',
+        'light-surface-container-highest': '#DCE4F2',
+        'light-on-surface': '#09214D',
+        'light-surface-variant': '#DFE2F3',
+        'light-on-surface-variant': '#424654',
+        'light-outline': '#737785',
+        'light-outline-variant': '#C2C6D6',
+        'light-inverse-surface': '#09214D',
+        'light-inverse-on-surface': '#EFF1F3',
+        'light-inverse-primary': '#B1C5FF',
+        'light-shadow': '#09214D',
+        'light-scrim': '#000000',
+        'dark-primary': '#B1C5FF',
+        'dark-on-primary': '#002C71',
+        'dark-primary-container': '#1D63DC',
+        'dark-on-primary-container': '#E6EAFF',
+        'dark-secondary': '#B2C6FB',
+        'dark-on-secondary': '#1A2F5B',
+        'dark-secondary-container': '#344876',
+        'dark-on-secondary-container': '#DAE2FF',
+        'dark-tertiary': '#D2BBFF',
+        'dark-on-tertiary': '#3F008E',
+        'dark-tertiary-container': '#5A00C6',
+        'dark-on-tertiary-container': '#F1E6FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0B1324',
+        'dark-on-background': '#E6ECF7',
+        'dark-surface': '#101B33',
+        'dark-surface-dim': '#0B1324',
+        'dark-surface-bright': '#1D2B4A',
+        'dark-surface-container-lowest': '#080E1C',
+        'dark-surface-container-low': '#13203B',
+        'dark-surface-container': '#182747',
+        'dark-surface-container-high': '#203258',
+        'dark-surface-container-highest': '#293E6B',
+        'dark-on-surface': '#E6ECF7',
+        'dark-surface-variant': '#2C3A57',
+        'dark-on-surface-variant': '#C2C6D6',
+        'dark-outline': '#8C909F',
+        'dark-outline-variant': '#3A496B',
+        'dark-inverse-surface': '#E6ECF7',
+        'dark-inverse-on-surface': '#09214D',
+        'dark-inverse-primary': '#004BB5',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Sans"', 'sans-serif'],
+        'headline': ['"Instrument Sans"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Alata"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600;700&amp;family=Alata&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="min-h-[1024px] flex flex-col bg-light-background text-light-on-surface font-body antialiased" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <header class="sticky top-0 z-40 bg-navy text-on-navy border-b border-light-secondary">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <span class="font-headline text-title-lg text-on-navy">Apala Learning</span>
+        <span class="px-2.5 py-0.5 rounded-full bg-light-primary-container text-on-navy font-label text-label-sm">CBT Mock Exam</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <div id="live-timer-box" hidden class="px-3.5 py-1.5 rounded-full bg-dark-surface-container text-on-navy font-mono text-mono-sm tabular-nums">
+          Time Left: <span id="mock-timer">60:00</span>
+        </div>
+        <a id="back-exam-btn" href="../competitive-exams-hub/CompetitiveExamsHub.html" class="px-4 py-1.5 rounded-full border border-dark-outline-variant text-on-navy font-label text-label-md hover:bg-dark-surface-container">Exit Exam</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8">
+    <!-- Stage 1: Exam Instructions -->
+    <section id="instructions-stage" class="max-w-3xl mx-auto bg-light-surface rounded-lg p-8 border border-light-surface-variant shadow-sm flex flex-col gap-6">
+      <div class="border-b border-light-surface-variant pb-4">
+        <span class="px-3 py-1 rounded-full bg-competitive-tint text-competitive font-label text-label-sm">Examination Instructions</span>
+        <h1 id="inst-title" class="font-headline text-headline-md text-navy mt-2">Full-Length Mock Test</h1>
+        <p id="inst-meta" class="font-body text-body-md text-light-on-surface-variant mt-1">Timed Computer-Based Test (CBT) Pattern</p>
+      </div>
+
+      <div class="flex flex-col gap-3 font-body text-body-md text-light-on-surface-variant">
+        <p>1. The countdown timer at the top right will display the remaining time. The test auto-submits when the timer reaches 00:00.</p>
+        <p>2. Use <strong class="text-navy">Save &amp; Next</strong> to record your response and move ahead, or <strong class="text-navy">Mark for Review</strong> to revisit a question later.</p>
+        <p>3. Use the <strong class="text-navy">Question Palette</strong> on the right to jump directly to any question.</p>
+        <p id="inst-neg-rule">4. Negative marking applies as per the official examination pattern.</p>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-4 pt-2">
+        <button id="begin-mock-btn" type="button" class="px-7 py-3 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-lg hover:bg-light-primary">I Am Ready to Begin</button>
+      </div>
+    </section>
+
+    <!-- Stage 2: Live Timed CBT Interface -->
+    <section id="exam-stage" hidden class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <div class="lg:col-span-8 bg-light-surface rounded-lg p-6 border border-light-surface-variant shadow-sm flex flex-col gap-6">
+        <div class="flex items-center justify-between border-b border-light-surface-variant pb-4">
+          <span id="q-number-label" class="font-mono text-mono-sm text-light-primary">Question 1 of 6</span>
+          <span id="q-marks-label" class="font-label text-label-md text-light-on-surface-variant">+2 / -0.5</span>
+        </div>
+
+        <h2 id="q-text" class="font-title text-title-lg text-navy">Question text</h2>
+        <div id="q-options" class="flex flex-col gap-3"></div>
+
+        <div class="pt-4 border-t border-light-surface-variant flex flex-wrap items-center justify-between gap-3">
+          <div class="flex flex-wrap items-center gap-2.5">
+            <button id="clear-resp-btn" type="button" class="px-4 py-2 rounded-full border border-light-outline-variant text-navy font-label text-label-md hover:bg-light-surface-container">Clear Response</button>
+            <button id="mark-review-btn" type="button" class="px-4 py-2 rounded-full border border-competitive text-competitive font-label text-label-md hover:bg-competitive-tint">Mark for Review &amp; Next</button>
+          </div>
+          <button id="save-next-btn" type="button" class="px-6 py-2.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-lg hover:bg-light-primary">Save &amp; Next</button>
+        </div>
+      </div>
+
+      <!-- Question Palette Sidebar -->
+      <aside class="lg:col-span-4 bg-light-surface rounded-lg p-5 border border-light-surface-variant shadow-sm flex flex-col gap-5">
+        <h3 class="font-title text-title-lg text-navy border-b border-light-surface-variant pb-3">Question Palette</h3>
+        <div id="palette-grid" class="grid grid-cols-5 gap-2.5"></div>
+        <div class="grid grid-cols-2 gap-2 text-body-sm font-body text-light-on-surface-variant pt-2 border-t border-light-surface-variant">
+          <span class="text-success">Green: Answered</span>
+          <span class="text-competitive">Purple: Marked</span>
+          <span class="text-light-error">Red: Not Answered</span>
+          <span>Gray: Not Visited</span>
+        </div>
+        <button id="open-submit-confirm" type="button" class="w-full py-3 rounded-full bg-navy text-on-navy font-label text-label-lg hover:bg-light-primary">Submit Mock Test</button>
+      </aside>
+    </section>
+
+    <!-- Submit Confirmation Modal -->
+    <div id="submit-confirm-modal" hidden class="fixed inset-0 z-50 bg-navy/70 flex items-center justify-center p-4">
+      <div class="bg-light-surface rounded-lg p-6 border border-light-surface-variant shadow-xl max-w-md w-full flex flex-col gap-4">
+        <h3 class="font-title text-title-lg text-navy">Submit Mock Test?</h3>
+        <p id="confirm-summary" class="font-body text-body-md text-light-on-surface-variant">Are you sure you want to submit your answers now?</p>
+        <div class="flex items-center justify-end gap-3 pt-2">
+          <button id="cancel-submit-btn" type="button" class="px-4 py-2 rounded-full border border-light-outline-variant text-navy font-label text-label-md">Resume Test</button>
+          <button id="confirm-submit-btn" type="button" class="px-5 py-2 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md">Confirm Submit</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stage 3: Performance Report -->
+    <section id="report-stage" hidden class="max-w-4xl mx-auto flex flex-col gap-6">
+      <div class="bg-light-surface rounded-lg p-6 border border-light-surface-variant shadow-sm flex flex-col gap-5">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-light-surface-variant pb-4">
+          <div>
+            <span class="px-3 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Mock Test Submitted</span>
+            <h2 class="font-headline text-headline-md text-navy mt-2">Mock Test Performance Report</h2>
+          </div>
+          <a id="report-back-btn" href="../competitive-exams-hub/CompetitiveExamsHub.html" class="px-5 py-2.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-lg self-start">Back to Exam Portal</a>
+        </div>
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+          <div class="p-4 rounded-md bg-hero-tint"><p class="font-body text-body-sm text-light-on-surface-variant">Final Score</p><p id="rep-score" class="font-headline text-headline-md text-navy tabular-nums">0</p></div>
+          <div class="p-4 rounded-md bg-success-container"><p class="font-body text-body-sm text-on-success-container">Correct</p><p id="rep-correct" class="font-headline text-headline-md text-success tabular-nums">0</p></div>
+          <div class="p-4 rounded-md bg-light-error-container"><p class="font-body text-body-sm text-light-on-error-container">Wrong</p><p id="rep-wrong" class="font-headline text-headline-md text-light-error tabular-nums">0</p></div>
+          <div class="p-4 rounded-md bg-light-surface-container"><p class="font-body text-body-sm text-light-on-surface-variant">Accuracy</p><p id="rep-accuracy" class="font-headline text-headline-md text-navy tabular-nums">0%</p></div>
+        </div>
+      </div>
+      <div id="rep-explanations" class="flex flex-col gap-4"></div>
+    </section>
+  </main>
+
+  <script>
+    const DB_NAME = 'apala_learning_pdfs';
+    const DEFAULT_MOCK_QS = [
+      { q: 'If x + 1/x = 5, find the value of x² + 1/x².', opts: ['21', '23', '25', '27'], ans: 1, exp: '(x + 1/x)² = x² + 1/x² + 2 => 25 - 2 = 23.' },
+      { q: 'Which Five-Year Plan was terminated one year early in 1978?', opts: ['Third Plan', 'Fourth Plan', 'Fifth Plan', 'Sixth Plan'], ans: 2, exp: 'The Fifth Five-Year Plan (1974–79) was terminated by the Janata Party government in 1978.' },
+      { q: 'Select the correctly spelt word:', opts: ['Accomodation', 'Accommodation', 'Acommodation', 'Acomodation'], ans: 1, exp: 'Accommodation has double "c" and double "m".' },
+      { q: 'A train 150 m long passes a pole in 15 seconds. What is its speed in km/h?', opts: ['32 km/h', '36 km/h', '40 km/h', '45 km/h'], ans: 1, exp: 'Speed = 150/15 = 10 m/s = 10 × (18/5) = 36 km/h.' },
+      { q: 'Who appoints the Governor of the Reserve Bank of India (RBI)?', opts: ['President of India', 'Central Government', 'Finance Commission', 'Parliament'], ans: 1, exp: 'The RBI Governor is appointed by the Central Government (Appointments Committee of the Cabinet).' },
+      { q: 'Which vitamin is essential for blood clotting?', opts: ['Vitamin A', 'Vitamin C', 'Vitamin D', 'Vitamin K'], ans: 3, exp: 'Vitamin K is required for synthesis of prothrombin needed for blood coagulation.' }
+    ];
+
+    const params = new URLSearchParams(window.location.search);
+    const examName = params.get('exam') || 'Competitive Exam';
+    const mockId = params.get('mock') || 'default';
+    const returnUrl = params.get('return') || '../competitive-exams-hub/CompetitiveExamsHub.html';
+    document.getElementById('back-exam-btn').href = returnUrl;
+    document.getElementById('report-back-btn').href = returnUrl;
+
+    let activeMock = {
+      id: mockId,
+      exam: examName,
+      title: params.get('title') || `${examName} — Full-Length Mock Test`,
+      durationMin: 60,
+      marksPerQ: 2,
+      negMarks: 0.5,
+      questions: DEFAULT_MOCK_QS
+    };
+
+    let currentIdx = 0;
+    const answers = {};
+    const marked = new Set();
+    const visited = new Set([0]);
+    let secondsLeft = 3600;
+    let timerId = null;
+    let finished = false;
+
+    function openDb() {
+      return new Promise((resolve, reject) => {
+        try {
+          const req = indexedDB.open(DB_NAME, 3);
+          req.onupgradeneeded = (e) => {
+            const db = e.target.result;
+            ['class10_bihar_pdfs', 'exam_topic_pdfs', 'exam_custom_syllabus', 'exam_test_series', 'exam_mock_tests', 'exam_attempts'].forEach((s) => {
+              if (!db.objectStoreNames.contains(s)) db.createObjectStore(s, { keyPath: 'id' });
+            });
+          };
+          req.onsuccess = () => resolve(req.result);
+          req.onerror = () => reject(req.error);
+        } catch (err) { reject(err); }
+      });
+    }
+
+    async function loadCustomMock() {
+      try {
+        const db = await openDb();
+        const found = await new Promise((resolve) => {
+          const tx = db.transaction('exam_mock_tests', 'readonly');
+          const req = tx.objectStore('exam_mock_tests').get(mockId);
+          req.onsuccess = () => resolve(req.result || null);
+          req.onerror = () => resolve(null);
+        });
+        if (found && found.questions && found.questions.length) activeMock = found;
+      } catch (e) {}
+      document.getElementById('inst-title').textContent = activeMock.title;
+      document.getElementById('inst-meta').textContent = `${activeMock.exam} • ${activeMock.questions.length} Questions • ${activeMock.durationMin || 60} Minutes • ${activeMock.questions.length * (activeMock.marksPerQ || 2)} Marks`;
+      document.getElementById('inst-neg-rule').textContent = `4. Marking Scheme: +${activeMock.marksPerQ || 2} for correct answer, -${activeMock.negMarks || 0} for incorrect answer.`;
+    }
+
+    function renderQuestion() {
+      visited.add(currentIdx);
+      const q = activeMock.questions[currentIdx];
+      document.getElementById('q-number-label').textContent = `Question ${currentIdx + 1} of ${activeMock.questions.length}`;
+      document.getElementById('q-marks-label').textContent = `+${activeMock.marksPerQ || 2} / -${activeMock.negMarks || 0}`;
+      document.getElementById('q-text').textContent = q.q;
+
+      const optsEl = document.getElementById('q-options');
+      optsEl.innerHTML = q.opts.map((o, idx) => `
+        <label class="flex items-center gap-3 p-4 rounded-md border ${answers[currentIdx] === idx ? 'border-light-primary-container bg-hero-tint' : 'border-light-surface-variant bg-light-surface-container-low'} cursor-pointer">
+          <input type="radio" name="mock_opt" value="${idx}" ${answers[currentIdx] === idx ? 'checked' : ''} class="mock-radio text-light-primary">
+          <span class="font-body text-body-md text-navy">${o}</span>
+        </label>
+      `).join('');
+
+      optsEl.querySelectorAll('.mock-radio').forEach((r) => {
+        r.addEventListener('change', () => {
+          answers[currentIdx] = Number(r.value);
+          renderQuestion();
+        });
+      });
+
+      renderPalette();
+    }
+
+    function renderPalette() {
+      const grid = document.getElementById('palette-grid');
+      grid.innerHTML = activeMock.questions.map((_, idx) => {
+        let cls = 'bg-light-surface-container text-navy border-light-outline-variant';
+        if (marked.has(idx)) cls = 'bg-competitive text-on-navy border-competitive';
+        else if (answers[idx] !== undefined) cls = 'bg-success text-on-success border-success';
+        else if (visited.has(idx)) cls = 'bg-light-error-container text-light-on-error-container border-light-error';
+        if (idx === currentIdx) cls += ' ring-2 ring-navy';
+        return `<button type="button" data-idx="${idx}" class="pal-btn h-10 rounded-md border font-mono text-mono-sm ${cls}">${idx + 1}</button>`;
+      }).join('');
+
+      grid.querySelectorAll('.pal-btn').forEach((b) => {
+        b.addEventListener('click', () => {
+          currentIdx = Number(b.dataset.idx);
+          renderQuestion();
+        });
+      });
+    }
+
+    document.getElementById('begin-mock-btn').addEventListener('click', () => {
+      document.getElementById('instructions-stage').setAttribute('hidden', '');
+      document.getElementById('exam-stage').removeAttribute('hidden');
+      document.getElementById('live-timer-box').removeAttribute('hidden');
+      secondsLeft = (activeMock.durationMin || 60) * 60;
+      renderQuestion();
+      timerId = setInterval(() => {
+        if (finished) return;
+        secondsLeft--;
+        const m = String(Math.floor(Math.max(0, secondsLeft) / 60)).padStart(2, '0');
+        const s = String(Math.max(0, secondsLeft) % 60).padStart(2, '0');
+        document.getElementById('mock-timer').textContent = `${m}:${s}`;
+        if (secondsLeft <= 0) finalizeMock();
+      }, 1000);
+    });
+
+    document.getElementById('save-next-btn').addEventListener('click', () => {
+      marked.delete(currentIdx);
+      if (currentIdx < activeMock.questions.length - 1) currentIdx++;
+      renderQuestion();
+    });
+    document.getElementById('mark-review-btn').addEventListener('click', () => {
+      marked.add(currentIdx);
+      if (currentIdx < activeMock.questions.length - 1) currentIdx++;
+      renderQuestion();
+    });
+    document.getElementById('clear-resp-btn').addEventListener('click', () => {
+      delete answers[currentIdx];
+      marked.delete(currentIdx);
+      renderQuestion();
+    });
+
+    document.getElementById('open-submit-confirm').addEventListener('click', () => {
+      const ansCount = Object.keys(answers).length;
+      document.getElementById('confirm-summary').textContent = `You have answered ${ansCount} of ${activeMock.questions.length} questions. Confirm submission?`;
+      document.getElementById('submit-confirm-modal').removeAttribute('hidden');
+    });
+    document.getElementById('cancel-submit-btn').addEventListener('click', () => {
+      document.getElementById('submit-confirm-modal').setAttribute('hidden', '');
+    });
+    document.getElementById('confirm-submit-btn').addEventListener('click', finalizeMock);
+
+    async function finalizeMock() {
+      if (finished) return;
+      finished = true;
+      clearInterval(timerId);
+      document.getElementById('submit-confirm-modal').setAttribute('hidden', '');
+      document.getElementById('exam-stage').setAttribute('hidden', '');
+      document.getElementById('live-timer-box').setAttribute('hidden', '');
+      document.getElementById('report-stage').removeAttribute('hidden');
+
+      let correct = 0;
+      let wrong = 0;
+      const mPerQ = Number(activeMock.marksPerQ || 2);
+      const neg = Number(activeMock.negMarks || 0);
+
+      activeMock.questions.forEach((q, idx) => {
+        if (answers[idx] === undefined) return;
+        if (answers[idx] === q.ans) correct++;
+        else wrong++;
+      });
+
+      const score = Math.max(0, (correct * mPerQ) - (wrong * neg));
+      const attempted = correct + wrong;
+      const accuracy = attempted > 0 ? Math.round((correct / attempted) * 100) : 0;
+
+      document.getElementById('rep-score').textContent = `${score} / ${activeMock.questions.length * mPerQ}`;
+      document.getElementById('rep-correct').textContent = String(correct);
+      document.getElementById('rep-wrong').textContent = String(wrong);
+      document.getElementById('rep-accuracy').textContent = `${accuracy}%`;
+
+      document.getElementById('rep-explanations').innerHTML = activeMock.questions.map((q, idx) => {
+        const chosen = answers[idx];
+        const ok = chosen === q.ans;
+        return `
+          <div class="bg-light-surface rounded-lg p-5 border border-light-surface-variant flex flex-col gap-2">
+            <div class="flex items-center justify-between">
+              <span class="font-mono text-mono-sm text-light-primary">Question ${idx + 1}</span>
+              <span class="font-label text-label-sm ${chosen === undefined ? 'text-light-on-surface-variant' : (ok ? 'text-success' : 'text-light-error')}">${chosen === undefined ? 'Unattempted' : (ok ? 'Correct' : 'Incorrect')}</span>
+            </div>
+            <p class="font-title text-title-md text-navy">${q.q}</p>
+            <p class="font-body text-body-sm text-success">Correct Answer: ${q.opts[q.ans]}</p>
+            <p class="font-body text-body-sm text-light-on-surface-variant bg-light-surface-container-low p-3 rounded-md">${q.exp || 'Solution verified by Apala Learning.'}</p>
+          </div>
+        `;
+      }).join('');
+
+      try {
+        const db = await openDb();
+        const tx = db.transaction('exam_attempts', 'readwrite');
+        tx.objectStore('exam_attempts').put({
+          id: `mock_att_${Date.now()}`,
+          kind: 'Mock Test',
+          exam: activeMock.exam,
+          title: activeMock.title,
+          score,
+          totalMarks: activeMock.questions.length * mPerQ,
+          accuracy,
+          date: new Date().toLocaleDateString()
+        });
+      } catch (e) {}
+    }
+
+    loadCustomMock();
+  </script>
+
+
+</body></html>
