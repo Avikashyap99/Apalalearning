@@ -1,1 +1,383 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Class 8 Chapter Detail — Apala Learning</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy': '#09214D',
+        'on-navy': '#FFFFFF',
+        'hero-tint': '#EBF3FE',
+        'competitive': '#6616D7',
+        'competitive-tint': '#F7EDFF',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#004BB5',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1D63DC',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#4A5D8C',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DAE2FF',
+        'light-on-secondary-container': '#001946',
+        'light-tertiary': '#6616D7',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#F7EDFF',
+        'light-on-tertiary-container': '#25005A',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7F9FB',
+        'light-on-background': '#09214D',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#E6E8EA',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F9FB',
+        'light-surface-container': '#EFF3FA',
+        'light-surface-container-high': '#E6ECF7',
+        'light-surface-container-highest': '#DCE4F2',
+        'light-on-surface': '#09214D',
+        'light-surface-variant': '#DFE2F3',
+        'light-on-surface-variant': '#424654',
+        'light-outline': '#737785',
+        'light-outline-variant': '#C2C6D6',
+        'light-inverse-surface': '#09214D',
+        'light-inverse-on-surface': '#EFF1F3',
+        'light-inverse-primary': '#B1C5FF',
+        'light-shadow': '#09214D',
+        'light-scrim': '#000000',
+        'dark-primary': '#B1C5FF',
+        'dark-on-primary': '#002C71',
+        'dark-primary-container': '#1D63DC',
+        'dark-on-primary-container': '#E6EAFF',
+        'dark-secondary': '#B2C6FB',
+        'dark-on-secondary': '#1A2F5B',
+        'dark-secondary-container': '#344876',
+        'dark-on-secondary-container': '#DAE2FF',
+        'dark-tertiary': '#D2BBFF',
+        'dark-on-tertiary': '#3F008E',
+        'dark-tertiary-container': '#5A00C6',
+        'dark-on-tertiary-container': '#F1E6FF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0B1324',
+        'dark-on-background': '#E6ECF7',
+        'dark-surface': '#101B33',
+        'dark-surface-dim': '#0B1324',
+        'dark-surface-bright': '#1D2B4A',
+        'dark-surface-container-lowest': '#080E1C',
+        'dark-surface-container-low': '#13203B',
+        'dark-surface-container': '#182747',
+        'dark-surface-container-high': '#203258',
+        'dark-surface-container-highest': '#293E6B',
+        'dark-on-surface': '#E6ECF7',
+        'dark-surface-variant': '#2C3A57',
+        'dark-on-surface-variant': '#C2C6D6',
+        'dark-outline': '#8C909F',
+        'dark-outline-variant': '#3A496B',
+        'dark-inverse-surface': '#E6ECF7',
+        'dark-inverse-on-surface': '#09214D',
+        'dark-inverse-primary': '#004BB5',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Sans"', 'sans-serif'],
+        'headline': ['"Instrument Sans"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Alata"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600;700&amp;family=Alata&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="min-h-[1024px] flex flex-col bg-light-background text-light-on-surface font-body antialiased" data-stitch-vh="min-h-[1024px]===min-h-screen">
 
+  <header class="sticky top-0 z-40 bg-light-surface border-b border-light-surface-variant">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="../homepage/Homepage.html" class="flex items-center gap-2.5 shrink-0">
+        <svg class="w-8 h-8 text-light-primary-container" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path d="M4 7.5C4 6.4 4.9 5.5 6 5.5H13.5C14.9 5.5 16 6.6 16 8V25.5C15 24.5 13.7 24 12.2 24H6C4.9 24 4 23.1 4 22V7.5Z" fill="currentColor"></path>
+          <path d="M28 7.5C28 6.4 27.1 5.5 26 5.5H18.5C17.1 5.5 16 6.6 16 8V25.5C17 24.5 18.3 24 19.8 24H26C27.1 24 28 23.1 28 22V7.5Z" fill="#09214D"></path>
+          <path d="M7.5 10H12.5M7.5 14H12.5M19.5 10H24.5M19.5 14H24.5" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round"></path>
+        </svg>
+        <span class="font-headline text-title-lg text-navy">Apala Learning</span>
+      </a>
+      <nav aria-label="Subject switcher" class="hidden lg:flex items-center gap-4">
+        <a href="../class-8-hindi/Class8Hindi.html" class="font-label text-label-md text-light-on-surface-variant hover:text-navy py-1">Hindi</a>
+        <a href="../class-8-english/Class8English.html" class="font-label text-label-md text-light-on-surface-variant hover:text-navy py-1">English</a>
+        <a href="../class-8-mathematics/Class8Mathematics.html" class="font-label text-label-md text-light-on-surface-variant hover:text-navy py-1">Mathematics</a>
+        <a href="../class-8-science/Class8Science.html" class="font-label text-label-md text-light-on-surface-variant hover:text-navy py-1">Science</a>
+        <a href="../class-8-social-science/Class8SocialScience.html" class="font-label text-label-md text-light-on-surface-variant hover:text-navy py-1">Social Science</a>
+        <a href="../class-8-sanskrit/Class8Sanskrit.html" class="font-label text-label-md text-light-on-surface-variant hover:text-navy py-1">Sanskrit</a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <a id="back-subject-btn" href="../class-8-hindi/Class8Hindi.html" class="inline-flex items-center gap-1 px-3.5 py-1.5 rounded-full border border-light-outline-variant text-navy font-label text-label-md hover:bg-hero-tint">
+          <span class="material-symbols-outlined text-lg">arrow_back</span><span>Subject</span>
+        </a>
+        <a href="../homepage/Homepage.html" class="inline-flex items-center gap-1 px-3.5 py-1.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md">Home</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <section class="bg-hero-tint border-b border-light-surface-variant py-8">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col gap-4">
+        <nav aria-label="Breadcrumb" class="flex flex-wrap items-center gap-2 font-label text-label-md text-light-on-surface-variant">
+          <a href="../homepage/Homepage.html" class="hover:text-light-primary">Home</a><span>/</span>
+          <a href="../class-8-subjects/Class8Subjects.html" class="hover:text-light-primary">Class 8</a><span>/</span>
+          <a id="crumb-subject" href="../class-8-hindi/Class8Hindi.html" class="hover:text-light-primary">Hindi</a><span>/</span>
+          <span id="crumb-chapter" class="text-navy">Chapter 1</span>
+        </nav>
+
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <div class="flex flex-col gap-2">
+            <span id="chapter-badge" class="self-start px-3 py-1 rounded-full bg-light-surface text-light-primary font-label text-label-md border border-light-surface-variant">Class 8 Hindi • Chapter 1</span>
+            <h1 id="chapter-title" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-navy">लाख की चूड़ियाँ (Vasant Bhag 3)</h1>
+            <p id="chapter-intro" class="font-body text-body-lg text-light-on-surface-variant max-w-3xl">Complete chapter summary, topic-wise lessons, easy explanations, important notes, NCERT Q&amp;A, and practice quiz.</p>
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <a id="prev-ch-btn" href="?subject=hindi&amp;ch=0" class="px-4 py-2 rounded-full border border-light-outline-variant bg-light-surface text-navy font-label text-label-md hover:bg-light-surface-container">← Previous</a>
+            <a id="next-ch-btn" href="?subject=hindi&amp;ch=1" class="px-4 py-2 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md">Next Chapter →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 grid grid-cols-1 lg:grid-cols-12 gap-8">
+      <!-- Left: Content, Topics & Q&A -->
+      <div class="lg:col-span-8 flex flex-col gap-6">
+        <!-- Chapter Content & Easy Explanation -->
+        <section class="bg-light-surface rounded-lg p-6 border border-light-surface-variant shadow-sm flex flex-col gap-3">
+          <h2 class="font-headline text-title-lg text-navy">Chapter Content &amp; Easy Explanation</h2>
+          <p id="chapter-content" class="font-body text-body-md text-light-on-surface-variant leading-relaxed">यह कहानी बदलू नामक एक मनिहार की है जो लाख की सुंदर चूड़ियाँ बनाता था। मशीनी युग आने के बाद काँच की चूड़ियों का प्रचलन बढ़ा, जिससे बदलू का पैतृक व्यवसाय प्रभावित हुआ।</p>
+          <div class="p-4 rounded-md bg-hero-tint border border-light-surface-variant">
+            <span class="font-label text-label-md text-navy block mb-1">Important Notes</span>
+            <p id="chapter-notes" class="font-body text-body-sm text-light-on-surface-variant">मुख्य बिंदु: (1) वस्तु-विनिमय प्रणाली (Barter System), (2) मशीनीकरण का पारंपरिक कारीगरों पर प्रभाव, (3) स्वाभिमान और मानवीय संवेदना।</p>
+          </div>
+        </section>
+
+        <!-- Topic-wise Lessons -->
+        <section class="bg-light-surface rounded-lg p-6 border border-light-surface-variant shadow-sm flex flex-col gap-4">
+          <div class="flex items-center justify-between">
+            <h2 class="font-headline text-title-lg text-navy">Topic-wise Lessons</h2>
+            <span class="font-label text-label-sm text-light-primary">Click a topic to study</span>
+          </div>
+          <div id="topics-list" class="flex flex-col gap-3"></div>
+        </section>
+
+        <!-- Questions & Answers -->
+        <section class="bg-light-surface rounded-lg p-6 border border-light-surface-variant shadow-sm flex flex-col gap-4">
+          <h2 class="font-headline text-title-lg text-navy">Questions &amp; Answers</h2>
+          <div id="qa-list" class="flex flex-col gap-3"></div>
+        </section>
+      </div>
+
+      <!-- Right Sidebar: Practice MCQ & Chapter Test -->
+      <aside class="lg:col-span-4 flex flex-col gap-6">
+        <section class="bg-light-surface rounded-lg p-6 border border-light-surface-variant shadow-sm flex flex-col gap-4">
+          <div class="flex items-center justify-between">
+            <h3 class="font-title text-title-lg text-navy">Quick MCQ Practice</h3>
+            <span class="px-2.5 py-0.5 rounded-full bg-hero-tint text-light-primary font-label text-label-sm">1 Question</span>
+          </div>
+          <p id="mcq-question" class="font-body text-body-md text-navy">बदलू किस चीज़ की चूड़ियाँ बनाता था?</p>
+          <div id="mcq-options" class="flex flex-col gap-2"></div>
+          <p id="mcq-feedback" class="font-body text-body-sm hidden"></p>
+        </section>
+
+        <section class="bg-navy text-on-navy rounded-lg p-6 flex flex-col gap-3">
+          <h3 class="font-title text-title-lg">Ready for Chapter Test?</h3>
+          <p class="font-body text-body-sm text-light-inverse-on-surface">Test your understanding with timed chapter-wise MCQs and instant score analysis.</p>
+          <a href="../test-quiz/TestQuiz.html" class="mt-1 text-center px-5 py-2.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-lg">Start Chapter Test</a>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="bg-navy text-on-navy mt-auto py-6">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2 font-body text-body-sm text-light-inverse-on-surface">
+      <span>© 2026 Apala Learning — Class 8 Chapter Learning</span>
+      <a href="../class-8-subjects/Class8Subjects.html" class="hover:underline">All Class 8 Subjects</a>
+    </div>
+  </footer>
+
+  <script>
+    const DATA = {
+      hindi: {
+        name: 'Hindi', back: '../class-8-hindi/Class8Hindi.html',
+        chapters: [
+          { title: 'लाख की चूड़ियाँ (Vasant Bhag 3)', intro: 'मशीनी युग के प्रभाव और कारीगर बदलू के स्वाभिमान की मार्मिक कहानी।', content: 'लेखक बचपन में अपने मामा के गाँव जाता था जहाँ बदलू मनिहार लाख की सुंदर चूड़ियाँ बनाता था। बाद में काँच की चूड़ियों और मशीनों के आने से बदलू का काम बंद हो गया, फिर भी उसने अपना स्वाभिमान नहीं खोया।', notes: 'शब्दार्थ: मनिहार (चूड़ी बनाने वाला), पैतृक (पूर्वजों का), मुखातिब (सामने देखकर बोलना)।', topics: ['पाठ का सारांश', 'शब्दार्थ एवं मुहावरे', 'व्याकरण: संज्ञा और विशेषण'], qa: [{ q: 'बदलू को किस बात से चिढ़ थी?', a: 'बदलू को काँच की चूड़ियों से चिढ़ थी क्योंकि वे आसानी से टूट जाती थीं और उसकी रोज़ी-रोटी छीन रही थीं।' }], mcq: { q: 'बदलू किस चीज़ की चूड़ियाँ बनाता था?', opts: ['लाख की', 'काँच की', 'सोने की'], ans: 0 } },
+          { title: 'बस की यात्रा (व्यंग्य)', intro: 'हरिशंकर परसाई द्वारा रचित पुरानी बस और व्यवस्था पर हास्य-व्यंग्य।', content: 'पाँच मित्रों ने एक पुरानी बस से यात्रा करने का निर्णय लिया। बस की जर्जर हालत देखकर उन्हें लगा कि यह बस चलने लायक नहीं है, फिर भी ड्राइवर और हिस्सेदार उसे चलाते रहे।', notes: 'व्यंग्य शैली, तत्सम-तद्भव शब्द तथा मुहावरे।', topics: ['व्यंग्य का भावार्थ', 'कठिन शब्दार्थ', 'प्रश्नोत्तर अभ्यास'], qa: [{ q: 'लेखक को बस कैसी लगी?', a: 'लेखक को बस अत्यंत वृद्धा और जर्जर अवस्था में लगी।' }], mcq: { q: 'बस की यात्रा पाठ के लेखक कौन हैं?', opts: ['प्रेमचंद', 'हरिशंकर परसाई', 'कामतानाथ'], ans: 1 } }
+        ]
+      },
+      english: {
+        name: 'English', back: '../class-8-english/Class8English.html',
+        chapters: [
+          { title: 'The Best Christmas Present in the World', intro: 'A moving story from Honeydew about a letter found inside a roll-top desk.', content: 'The narrator buys an old roll-top desk and discovers a tin box containing Jim Macpherson’s last letter to Connie from the Christmas truce of 1914.', notes: 'Key themes: Peace during wartime, empathy, and human warmth.', topics: ['Prose Summary & Characters', 'Word Meanings & Vocabulary', 'Grammar: Past Tense & Modals'], qa: [{ q: 'What did the author find in the secret drawer?', a: 'He found a small black tin box containing a letter written by Jim Macpherson.' }], mcq: { q: 'Who wrote the letter found in the desk?', opts: ['Hans Wolf', 'Jim Macpherson', 'Connie'], ans: 1 } },
+          { title: 'The Ant and the Cricket (Poem)', intro: 'A fable in verse from Honeydew teaching the value of hard work and planning.', content: 'A silly young cricket sang all summer and saved nothing for winter. When winter arrived, he went to a miserly ant for food and shelter.', notes: 'Poetic device: Fable, rhyme scheme, personification.', topics: ['Poem Stanzas & Summary', 'Word Meanings', 'Comprehension Q&A'], qa: [{ q: 'Why did the cricket go to the ant?', a: 'To borrow shelter from rain and a mouthful of grain during winter.' }], mcq: { q: 'What did the cricket do all summer?', opts: ['Stored food', 'Sang happily', 'Built a house'], ans: 1 } }
+        ]
+      },
+      mathematics: {
+        name: 'Mathematics', back: '../class-8-mathematics/Class8Mathematics.html',
+        chapters: [
+          { title: 'Ch 1: Rational Numbers', intro: 'Properties of rational numbers under addition, subtraction, multiplication, and division.', content: 'A rational number is any number of the form p/q where p and q are integers and q ≠ 0. Key properties include Closure, Commutativity, Associativity, and Distributivity.', notes: 'Additive identity = 0; Multiplicative identity = 1; Additive inverse of a/b is -a/b.', topics: ['Closure & Commutative Property', 'Associative & Distributive Laws', 'Solved Examples & Practice'], qa: [{ q: 'What is the multiplicative inverse of -5/8?', a: '-8/5, because (-5/8) × (-8/5) = 1.' }], mcq: { q: 'Which number is the additive identity for rational numbers?', opts: ['1', '0', '-1'], ans: 1 } },
+          { title: 'Ch 2: Linear Equations in One Variable', intro: 'Solving equations with variables on both sides and reducing to simpler forms.', content: 'An algebraic equation is an equality involving variables. In linear equations, the highest power of the variable is 1.', notes: 'Always balance both sides when transposing terms.', topics: ['Solving Equations with Variables on Both Sides', 'Word Problems Practice'], qa: [{ q: 'Solve: 2x - 3 = 7', a: '2x = 10 ⇒ x = 5.' }], mcq: { q: 'What is the solution of 3x + 5 = 14?', opts: ['2', '3', '4'], ans: 1 } }
+        ]
+      },
+      science: {
+        name: 'Science', back: '../class-8-science/Class8Science.html',
+        chapters: [
+          { title: 'Ch 1: Crop Production and Management', intro: 'Agricultural practices from soil preparation to harvesting and storage.', content: 'Crops in India are broadly classified into Kharif (rainy season: paddy, maize) and Rabi (winter season: wheat, gram). Seven key steps include soil preparation, sowing, manuring, irrigation, weeding, harvesting, and storage.', notes: 'Rhizobium bacteria in root nodules of leguminous plants fix atmospheric nitrogen.', topics: ['Kharif & Rabi Crops', 'Agricultural Implements & Irrigation', 'Storage & Nitrogen Fixation'], qa: [{ q: 'Give two examples of Kharif crops.', a: 'Paddy and maize.' }], mcq: { q: 'Which of the following is a Rabi crop?', opts: ['Paddy', 'Wheat', 'Soyabean'], ans: 1 } },
+          { title: 'Ch 2: Microorganisms: Friend and Foe', intro: 'Useful and harmful microbes, food preservation, and the nitrogen cycle.', content: 'Microorganisms include bacteria, fungi, protozoa, and algae. Lactobacillus helps make curd, while Yeast is used in baking and fermentation.', notes: 'Edward Jenner discovered the vaccine for smallpox in 1798.', topics: ['Friendly Microorganisms', 'Harmful Microbes & Food Preservation', 'Nitrogen Cycle'], qa: [{ q: 'Which bacterium promotes the formation of curd?', a: 'Lactobacillus.' }], mcq: { q: 'Yeast is used in the production of:', opts: ['Sugar', 'Alcohol', 'Hydrochloric acid'], ans: 1 } }
+        ]
+      },
+      'social-science': {
+        name: 'Social Science', back: '../class-8-social-science/Class8SocialScience.html',
+        chapters: [
+          { title: 'History Ch 1: How, When and Where', intro: 'How historians divide Indian history into periods and the importance of official surveys.', content: 'James Mill divided Indian history into Hindu, Muslim, and British periods. Modern historians prefer Ancient, Medieval, and Modern periods and rely on official records, diaries, and surveys.', notes: 'National Archives of India came up in the 1920s in New Delhi.', topics: ['Periodisation of History', 'Official Colonial Surveys & Sources', 'Important Dates & Q&A'], qa: [{ q: 'Who wrote "A History of British India"?', a: 'James Mill, a Scottish economist and political philosopher, in 1817.' }], mcq: { q: 'Where is the National Archives of India located?', opts: ['Kolkata', 'New Delhi', 'Mumbai'], ans: 1 } },
+          { title: 'Geography Ch 1: Resources', intro: 'Natural, human-made, and human resources and sustainable development.', content: 'Anything that can be used to satisfy a need and has utility or value is a resource. Conservation and sustainable development ensure resources last for future generations.', notes: 'Renewable resources replenish quickly; non-renewable resources have limited stock.', topics: ['Types of Resources', 'Resource Conservation & Sustainability'], qa: [{ q: 'What makes a substance a resource?', a: 'Utility or usability gives a substance value and makes it a resource.' }], mcq: { q: 'Which of these is a renewable resource?', opts: ['Coal', 'Solar Energy', 'Petroleum'], ans: 1 } }
+        ]
+      },
+      sanskrit: {
+        name: 'Sanskrit', back: '../class-8-sanskrit/Class8Sanskrit.html',
+        chapters: [
+          { title: 'अध्याय 1: सुभाषितानि', intro: 'रुचिरा भाग 3 के नीतिपरक श्लोक, हिन्दी अनुवाद, शब्दार्थ और अभ्यास।', content: 'सुभाषित शब्द सु + भाषित से मिलकर बना है जिसका अर्थ है सुंदर वचन। इस पाठ में गुणों का महत्व, विद्या, और सत्संगति से जुड़े श्लोक संकलित हैं।', notes: 'शब्दार्थ: माधुर्यम् (मिठास), मधुमक्षिका (मधुमक्खी), संतप्तस्य (तपे हुए का)।', topics: ['श्लोक एवं हिन्दी अनुवाद', 'शब्दार्थ एवं संधि-विच्छेद', 'अभ्यास प्रश्नोत्तर'], qa: [{ q: 'व्यसनिनः किं नश्यति?', a: 'व्यसनिनः विद्याफलं नश्यति।' }], mcq: { q: 'सुभाषित का क्या अर्थ है?', opts: ['कठोर वचन', 'सुंदर वचन', 'मौन'], ans: 1 } },
+          { title: 'अध्याय 2: बिलस्य वाणी न कदापि मे श्रुता', intro: 'पञ्चतन्त्र से ली गई खरनखर सिंह और दधिपुच्छ शृगाल की बुद्धिमत्ता की कथा।', content: 'एक भूखे शेर को गुफा मिली। गुफा का स्वामी सियार बुद्धिमत्ता से शेर की उपस्थिति भाँप लेता है और अपनी जान बचा लेता है।', notes: 'प्रत्यय: श्रुत्वा (श्रु + क्त्वा), प्रविश्य (प्र + विश् + ल्यप्)।', topics: ['कथा अनुवाद', 'प्रत्यय एवं व्याकरण', 'अभ्यास प्रश्न'], qa: [{ q: 'शृगालस्य नाम किम् आसीत्?', a: 'शृगालस्य नाम दधिपुच्छः आसीत्।' }], mcq: { q: 'सिंहस्य नाम किम् आसीत्?', opts: ['खरनखरः', 'दधिपुच्छः', 'गजाधरः'], ans: 0 } }
+        ]
+      }
+    };
+
+    const params = new URLSearchParams(window.location.search);
+    const subjKey = DATA[params.get('subject')] ? params.get('subject') : 'hindi';
+    const subj = DATA[subjKey];
+    let chIdx = parseInt(params.get('ch') || '0', 10);
+    if (isNaN(chIdx) || chIdx < 0) chIdx = 0;
+    if (chIdx >= subj.chapters.length) chIdx = subj.chapters.length - 1;
+    const ch = subj.chapters[chIdx];
+
+    document.getElementById('back-subject-btn').href = subj.back;
+    document.getElementById('crumb-subject').textContent = subj.name;
+    document.getElementById('crumb-subject').href = subj.back;
+    document.getElementById('crumb-chapter').textContent = ch.title;
+    document.getElementById('chapter-badge').textContent = `Class 8 ${subj.name} • Chapter ${chIdx + 1}`;
+    document.getElementById('chapter-title').textContent = ch.title;
+    document.getElementById('chapter-intro').textContent = ch.intro;
+    document.getElementById('chapter-content').textContent = ch.content;
+    document.getElementById('chapter-notes').textContent = ch.notes;
+
+    const prevIdx = Math.max(0, chIdx - 1);
+    const nextIdx = Math.min(subj.chapters.length - 1, chIdx + 1);
+    document.getElementById('prev-ch-btn').href = `?subject=${subjKey}&ch=${prevIdx}`;
+    document.getElementById('next-ch-btn').href = `?subject=${subjKey}&ch=${nextIdx}`;
+
+    const topicsEl = document.getElementById('topics-list');
+    ch.topics.forEach((t, i) => {
+      const a = document.createElement('a');
+      a.href = `../class-8-lesson/Class8Lesson.html?subject=${subjKey}&ch=${chIdx}&topic=${i}`;
+      a.className = 'p-4 rounded-md bg-light-surface-container-low border border-light-surface-variant hover:border-light-primary-container flex items-center justify-between gap-3';
+      a.innerHTML = `<div class="flex items-center gap-3"><span class="w-7 h-7 rounded-full bg-hero-tint text-light-primary font-mono text-mono-sm flex items-center justify-center">${i + 1}</span><span class="font-label text-label-lg text-navy">${t}</span></div><span class="font-label text-label-md text-light-primary">Open Lesson →</span>`;
+      topicsEl.appendChild(a);
+    });
+
+    const qaEl = document.getElementById('qa-list');
+    ch.qa.forEach((item, idx) => {
+      const div = document.createElement('div');
+      div.className = 'p-4 rounded-md bg-light-surface-container-low border border-light-surface-variant flex flex-col gap-1.5';
+      div.innerHTML = `<p class="font-label text-label-lg text-navy">Q${idx + 1}. ${item.q}</p><p class="font-body text-body-sm text-light-on-surface-variant"><strong class="text-success">Ans:</strong> ${item.a}</p>`;
+      qaEl.appendChild(div);
+    });
+
+    document.getElementById('mcq-question').textContent = ch.mcq.q;
+    const optsEl = document.getElementById('mcq-options');
+    const fbEl = document.getElementById('mcq-feedback');
+    ch.mcq.opts.forEach((opt, i) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'text-left px-4 py-2.5 rounded-md border border-light-outline-variant bg-light-surface-container-low hover:border-light-primary-container font-body text-body-sm text-navy';
+      btn.textContent = opt;
+      btn.onclick = () => {
+        fbEl.classList.remove('hidden');
+        if (i === ch.mcq.ans) {
+          fbEl.className = 'font-body text-body-sm text-success';
+          fbEl.textContent = 'Correct! Well done.';
+        } else {
+          fbEl.className = 'font-body text-body-sm text-light-error';
+          fbEl.textContent = 'Try again — review the chapter notes above.';
+        }
+      };
+      optsEl.appendChild(btn);
+    });
+  </script>
+
+
+</body></html>
