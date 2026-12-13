@@ -166,10 +166,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     [hidden] { display: none !important; }
   </style>
 </head>
-<body class="min-h-[1024px] flex flex-col bg-light-surface text-light-on-surface font-body antialiased" data-stitch-vh="min-h-[1024px]===min-h-screen">  <!-- Shared Navigation Header -->
+<body class="min-h-screen flex flex-col bg-light-surface text-light-on-surface font-body antialiased">
+  <!-- Shared Navigation Header -->
   <header class="sticky top-0 z-40 bg-light-surface border-b border-light-surface-variant">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
-      <a href="../homepage/Homepage.html" class="flex items-center gap-2.5 shrink-0">
+      <a href="index.html" class="flex items-center gap-2.5 shrink-0">
         <svg class="w-8 h-8 text-light-primary-container" viewBox="0 0 32 32" fill="none" aria-hidden="true">
           <path d="M4 7.5C4 6.4 4.9 5.5 6 5.5H13.5C14.9 5.5 16 6.6 16 8V25.5C15 24.5 13.7 24 12.2 24H6C4.9 24 4 23.1 4 22V7.5Z" fill="currentColor"></path>
           <path d="M28 7.5C28 6.4 27.1 5.5 26 5.5H18.5C17.1 5.5 16 6.6 16 8V25.5C17 24.5 18.3 24 19.8 24H26C27.1 24 28 23.1 28 22V7.5Z" fill="#09214D"></path>
@@ -179,34 +180,21 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       </a>
 
       <nav aria-label="Main navigation" class="hidden md:flex items-center gap-6">
-        <a href="../homepage/Homepage.html" aria-current="page" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary py-1">Home</a>
-        <a href="../our-courses/OurCourses.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-navy py-1 transition-colors duration-state-change">Our Courses</a>
+        <a href="index.html" aria-current="page" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary py-1">Home</a>
+        <a href="#school-education" class="font-label text-label-lg text-light-on-surface-variant hover:text-navy py-1 transition-colors duration-state-change">Our Courses</a>
         <a href="#why-choose" class="font-label text-label-lg text-light-on-surface-variant hover:text-navy py-1 transition-colors duration-state-change">About Us</a>
         <a href="#footer-contact" class="font-label text-label-lg text-light-on-surface-variant hover:text-navy py-1 transition-colors duration-state-change">Contact</a>
-        <a href="../student-dashboard/StudentDashboard.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-navy py-1 transition-colors duration-state-change">Dashboard</a>
-        <a href="../student-profile/StudentProfile.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-navy py-1 transition-colors duration-state-change">Profile</a>
+        <a href="profile.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-navy py-1 transition-colors duration-state-change">Profile</a>
       </nav>
 
       <div class="flex items-center gap-2.5 sm:gap-3">
-        <a href="../notifications/Notifications.html" aria-label="Notifications" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full text-navy hover:bg-hero-tint transition-colors duration-state-change">
-          <span class="material-symbols-outlined">notifications</span>
-          <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="absolute top-1 right-1 inline-flex items-center justify-center min-w-5 h-5 px-1 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm">
-            <span data-design-text-token="label-sm">3</span>
-          </span>
-        </a>
-
-        <a href="../student-login/StudentLogin.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="hidden sm:inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-lg hover:bg-light-primary transition-colors duration-state-change">
+        <a href="login.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="hidden sm:inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-lg hover:bg-light-primary transition-colors duration-state-change">
           <span class="material-symbols-outlined text-[18px]" aria-hidden="true">person</span>
           <span data-design-text-token="label-lg">Login</span>
         </a>
 
-        <a href="../student-registration/StudentRegistration.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="hidden sm:inline-flex items-center justify-center px-4 py-2 rounded-full border border-light-primary text-light-primary bg-light-surface font-label text-label-lg hover:bg-hero-tint transition-colors duration-state-change">
+        <a href="register.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="hidden sm:inline-flex items-center justify-center px-4 py-2 rounded-full border border-light-primary text-light-primary bg-light-surface font-label text-label-lg hover:bg-hero-tint transition-colors duration-state-change">
           <span data-design-text-token="label-lg">Sign Up</span>
-        </a>
-
-        <a href="../welcome/Welcome.html" aria-label="Logout" class="hidden sm:inline-flex items-center justify-center gap-1 px-3 py-2 rounded-full text-light-on-surface-variant hover:text-navy hover:bg-hero-tint font-label text-label-md transition-colors duration-state-change">
-          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">logout</span>
-          <span>Logout</span>
         </a>
 
         <button id="mobile-menu-btn" type="button" aria-label="Toggle menu" aria-controls="mobile-menu" aria-expanded="false" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full text-navy hover:bg-hero-tint">
@@ -217,19 +205,14 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
     <!-- Mobile Navigation Drawer -->
     <div id="mobile-menu" hidden class="md:hidden border-t border-light-surface-variant bg-light-surface px-4 py-4 flex flex-col gap-3">
-      <a href="../homepage/Homepage.html" aria-current="page" class="font-label text-label-lg text-light-primary py-1.5">Home</a>
-      <a href="../our-courses/OurCourses.html" class="font-label text-label-lg text-navy py-1.5">Our Courses</a>
+      <a href="index.html" aria-current="page" class="font-label text-label-lg text-light-primary py-1.5">Home</a>
+      <a href="#school-education" class="font-label text-label-lg text-navy py-1.5">Our Courses</a>
       <a href="#why-choose" class="font-label text-label-lg text-navy py-1.5">About Us</a>
       <a href="#footer-contact" class="font-label text-label-lg text-navy py-1.5">Contact</a>
-      <a href="../student-dashboard/StudentDashboard.html" class="font-label text-label-lg text-navy py-1.5">Dashboard</a>
-      <a href="../student-profile/StudentProfile.html" class="font-label text-label-lg text-navy py-1.5">Profile</a>
-      <a href="../welcome/Welcome.html" class="font-label text-label-lg text-light-primary py-1.5 inline-flex items-center gap-1.5">
-        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">logout</span>
-        <span>Logout</span>
-      </a>
+      <a href="profile.html" class="font-label text-label-lg text-navy py-1.5">Profile</a>
       <div class="pt-2 flex items-center gap-3 border-t border-light-surface-variant">
-        <a href="../student-login/StudentLogin.html" class="flex-1 text-center px-4 py-2 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-lg">Login</a>
-        <a href="../student-registration/StudentRegistration.html" class="flex-1 text-center px-4 py-2 rounded-full border border-light-primary text-light-primary font-label text-label-lg">Sign Up</a>
+        <a href="login.html" class="flex-1 text-center px-4 py-2 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-lg">Login</a>
+        <a href="register.html" class="flex-1 text-center px-4 py-2 rounded-full border border-light-primary text-light-primary font-label text-label-lg">Sign Up</a>
       </div>
     </div>
   </header>
@@ -251,7 +234,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
           <!-- Primary Category Cards -->
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-            <a href="../school-education/SchoolEducation.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-light-surface rounded-lg p-6 border border-light-surface-variant shadow-sm hover:border-light-primary-container hover:shadow-md transition-colors duration-state-change flex flex-col items-center text-center gap-4">
+            <a href="#school-education" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-light-surface rounded-lg p-6 border border-light-surface-variant shadow-sm hover:border-light-primary-container hover:shadow-md transition-colors duration-state-change flex flex-col items-center text-center gap-4">
               <div class="w-14 h-14 rounded-full bg-hero-tint text-light-primary-container flex items-center justify-center">
                 <span class="material-symbols-outlined text-[32px]" style="font-variation-settings: 'FILL' 1;">school</span>
               </div>
@@ -266,7 +249,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               </div>
             </a>
 
-            <a href="../competitive-exams-hub/CompetitiveExamsHub.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-light-surface rounded-lg p-6 border border-light-surface-variant shadow-sm hover:border-competitive hover:shadow-md transition-colors duration-state-change flex flex-col items-center text-center gap-4">
+            <a href="#competitive-exams" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-light-surface rounded-lg p-6 border border-light-surface-variant shadow-sm hover:border-competitive hover:shadow-md transition-colors duration-state-change flex flex-col items-center text-center gap-4">
               <div class="w-14 h-14 rounded-full bg-competitive-tint text-competitive flex items-center justify-center">
                 <span class="material-symbols-outlined text-[32px]" style="font-variation-settings: 'FILL' 1;">emoji_events</span>
               </div>
@@ -291,22 +274,17 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </div>
       </div>
     </section>
+
     <!-- School Education Section -->
-    <section class="py-12 lg:py-16 bg-light-surface">
+    <section id="school-education" class="py-12 lg:py-16 bg-light-surface">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col gap-8">
-        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
-          <div class="flex flex-col gap-2">
-            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-navy">School Education</h2>
-            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant">Select your class to access all six subjects, chapter lessons, and PDF study notes.</p>
-          </div>
-          <a href="../school-education/SchoolEducation.html" class="inline-flex items-center gap-1.5 font-label text-label-lg text-light-primary hover:underline shrink-0">
-            <span>View All Classes</span>
-            <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
-          </a>
+        <div class="flex flex-col gap-2">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-navy">School Education</h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant">Select your class to access all six subjects, chapter lessons, and PDF study notes.</p>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-          <a href="../class-8-subjects/Class8Subjects.html" class="bg-light-surface-container-low rounded-lg p-6 border border-light-surface-variant hover:border-light-primary-container hover:shadow-md transition-colors duration-state-change flex flex-col justify-between gap-4">
+          <div class="bg-light-surface-container-low rounded-lg p-6 border border-light-surface-variant flex flex-col justify-between gap-4">
             <div class="flex items-center justify-between">
               <span class="px-3 py-1 rounded-full bg-hero-tint text-light-primary font-label text-label-md">Foundation</span>
               <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">6 Subjects</span>
@@ -315,13 +293,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-navy">Class 8</h3>
               <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Hindi, English, Science, Mathematics, Social Science &amp; Sanskrit.</p>
             </div>
-            <span class="inline-flex items-center gap-1.5 font-label text-label-lg text-light-primary">
-              <span>Explore Class 8</span>
-              <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
-            </span>
-          </a>
+          </div>
 
-          <a href="../class-9-subjects/Class9Subjects.html" class="bg-light-surface-container-low rounded-lg p-6 border border-light-surface-variant hover:border-light-primary-container hover:shadow-md transition-colors duration-state-change flex flex-col justify-between gap-4">
+          <div class="bg-light-surface-container-low rounded-lg p-6 border border-light-surface-variant flex flex-col justify-between gap-4">
             <div class="flex items-center justify-between">
               <span class="px-3 py-1 rounded-full bg-hero-tint text-light-primary font-label text-label-md">Pre-Board</span>
               <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">6 Subjects</span>
@@ -330,13 +304,9 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-navy">Class 9</h3>
               <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Strong conceptual preparation across all six core school subjects.</p>
             </div>
-            <span class="inline-flex items-center gap-1.5 font-label text-label-lg text-light-primary">
-              <span>Explore Class 9</span>
-              <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
-            </span>
-          </a>
+          </div>
 
-          <a href="../class-10-subjects/Class10Subjects.html" class="bg-light-surface-container-low rounded-lg p-6 border border-light-surface-variant hover:border-light-primary-container hover:shadow-md transition-colors duration-state-change flex flex-col justify-between gap-4">
+          <div class="bg-light-surface-container-low rounded-lg p-6 border border-light-surface-variant flex flex-col justify-between gap-4">
             <div class="flex items-center justify-between">
               <span class="px-3 py-1 rounded-full bg-hero-tint text-light-primary font-label text-label-md">Board Exam</span>
               <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">6 Subjects</span>
@@ -345,61 +315,51 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-navy">Class 10</h3>
               <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Board-focused chapters, sample papers, PDF notes &amp; mock quizzes.</p>
             </div>
-            <span class="inline-flex items-center gap-1.5 font-label text-label-lg text-light-primary">
-              <span>Explore Class 10</span>
-              <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
-            </span>
-          </a>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- Competitive Exams Section -->
-    <section class="py-12 lg:py-16 bg-light-background border-y border-light-surface-variant">
+    <section id="competitive-exams" class="py-12 lg:py-16 bg-light-background border-y border-light-surface-variant">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col gap-8">
-        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
-          <div class="flex flex-col gap-2">
-            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-navy">Competitive Exams</h2>
-            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant">Targeted test series, quantitative aptitude, reasoning, and general awareness modules.</p>
-          </div>
-          <a href="../competitive-exams-hub/CompetitiveExamsHub.html" class="inline-flex items-center gap-1.5 font-label text-label-lg text-competitive hover:underline shrink-0">
-            <span>Browse Exam Batches</span>
-            <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
-          </a>
+        <div class="flex flex-col gap-2">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-navy">Competitive Exams</h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant">Targeted test series, quantitative aptitude, reasoning, and general awareness modules.</p>
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-          <a href="../competitive-exams-hub/CompetitiveExamsHub.html?cat=ssc" class="bg-light-surface rounded-lg p-5 border border-light-surface-variant hover:border-competitive transition-colors duration-state-change flex flex-col gap-3">
+          <div class="bg-light-surface rounded-lg p-5 border border-light-surface-variant flex flex-col gap-3">
             <div class="w-10 h-10 rounded-md bg-competitive-tint text-competitive flex items-center justify-center">
               <span class="material-symbols-outlined">assignment</span>
             </div>
             <h3 data-design-text-token="title-md" class="font-title text-title-md text-navy">SSC CGL &amp; CHSL</h3>
             <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Tier 1 &amp; Tier 2 mock tests, quant shortcuts, and daily current affairs.</p>
-          </a>
+          </div>
 
-          <a href="../competitive-exams-hub/CompetitiveExamsHub.html?cat=banking" class="bg-light-surface rounded-lg p-5 border border-light-surface-variant hover:border-competitive transition-colors duration-state-change flex flex-col gap-3">
+          <div class="bg-light-surface rounded-lg p-5 border border-light-surface-variant flex flex-col gap-3">
             <div class="w-10 h-10 rounded-md bg-competitive-tint text-competitive flex items-center justify-center">
               <span class="material-symbols-outlined">account_balance</span>
             </div>
             <h3 data-design-text-token="title-md" class="font-title text-title-md text-navy">Banking &amp; IBPS</h3>
             <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">PO &amp; Clerk Prelims + Mains reasoning puzzles and data interpretation.</p>
-          </a>
+          </div>
 
-          <a href="../competitive-exams-hub/CompetitiveExamsHub.html?cat=railway" class="bg-light-surface rounded-lg p-5 border border-light-surface-variant hover:border-competitive transition-colors duration-state-change flex flex-col gap-3">
+          <div class="bg-light-surface rounded-lg p-5 border border-light-surface-variant flex flex-col gap-3">
             <div class="w-10 h-10 rounded-md bg-competitive-tint text-competitive flex items-center justify-center">
               <span class="material-symbols-outlined">directions_railway</span>
             </div>
             <h3 data-design-text-token="title-md" class="font-title text-title-md text-navy">Railway RRB NTPC</h3>
             <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">CBT 1 &amp; 2 General Science, Mathematics, and previous year papers.</p>
-          </a>
+          </div>
 
-          <a href="../competitive-exams-hub/CompetitiveExamsHub.html" class="bg-light-surface rounded-lg p-5 border border-light-surface-variant hover:border-competitive transition-colors duration-state-change flex flex-col gap-3">
+          <div class="bg-light-surface rounded-lg p-5 border border-light-surface-variant flex flex-col gap-3">
             <div class="w-10 h-10 rounded-md bg-competitive-tint text-competitive flex items-center justify-center">
               <span class="material-symbols-outlined">verified</span>
             </div>
             <h3 data-design-text-token="title-md" class="font-title text-title-md text-navy">All 13 Exam Portals</h3>
             <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">PDF bundles, topic-wise notes, test series, and full-length CBT mocks.</p>
-          </a>
+          </div>
         </div>
       </div>
     </section>
@@ -466,10 +426,12 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <div class="md:col-span-3 flex flex-col gap-2">
         <h3 class="font-label text-label-lg text-on-navy">Quick Links</h3>
         <div class="flex flex-col gap-1.5 font-body text-body-sm text-light-inverse-on-surface">
-          <a href="../homepage/Homepage.html" class="hover:underline">Home</a>
-          <a href="../our-courses/OurCourses.html" class="hover:underline">Our Courses</a>
-          <a href="../school-education/SchoolEducation.html" class="hover:underline">School Education</a>
-          <a href="../student-dashboard/StudentDashboard.html" class="hover:underline">Student Dashboard</a>
+          <a href="index.html" class="hover:underline">Home</a>
+          <a href="#school-education" class="hover:underline">School Education</a>
+          <a href="login.html" class="hover:underline">Login</a>
+          <a href="register.html" class="hover:underline">Sign Up</a>
+          <a href="profile.html" class="hover:underline">Profile</a>
+          <a href="forgot-password.html" class="hover:underline">Forgot Password</a>
         </div>
       </div>
 
