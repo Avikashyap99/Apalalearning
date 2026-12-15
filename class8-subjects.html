@@ -3,305 +3,233 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Class 8 Subjects — Apala Learning</title>
+  <title>Class 8 — Apala Learning</title>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-  <script id="tailwind-config">
-    globalThis.tailwind = globalThis.tailwind || {};
-    globalThis.tailwind.config = {
-      darkMode: 'class',
+  <script>
+    tailwind.config = {
       theme: {
         extend: {
           colors: {
-            'navy': '#09214D',
-            'on-navy': '#FFFFFF',
-            'hero-tint': '#EBF3FE',
-            'competitive': '#6616D7',
-            'competitive-tint': '#F7EDFF',
-            'light-primary': '#004BB5',
-            'light-on-primary': '#FFFFFF',
-            'light-primary-container': '#1D63DC',
-            'light-on-primary-container': '#FFFFFF',
-            'light-secondary': '#4A5D8C',
-            'light-on-tertiary': '#FFFFFF',
-            'light-background': '#F7F9FB',
-            'light-surface': '#FFFFFF',
-            'light-surface-container-low': '#F7F9FB',
-            'light-on-surface': '#09214D',
-            'light-surface-variant': '#DFE2F3',
-            'light-on-surface-variant': '#424654',
-            'light-inverse-primary': '#B1C5FF',
-            'light-inverse-on-surface': '#EFF1F3'
-          },
-          borderRadius: { 'sm': '4px', 'DEFAULT': '8px', 'md': '12px', 'lg': '16px', 'xl': '24px', 'full': '9999px' },
-          fontFamily: {
-            'display': ['"Instrument Sans"', 'sans-serif'],
-            'headline': ['"Instrument Sans"', 'sans-serif'],
-            'title': ['"Instrument Sans"', 'sans-serif'],
-            'body': ['"Alata"', 'sans-serif'],
-            'label': ['"Instrument Sans"', 'sans-serif'],
-            'mono': ['"Source Code Pro"', 'monospace']
-          },
-          fontSize: {
-            'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
-            'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
-            'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
-            'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
-            'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
-            'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
-            'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
-            'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
-            'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
-            'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
-            'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }]
-          },
-          transitionDuration: { 'state-change': '150ms' },
-          transitionTimingFunction: { 'state-change': 'ease-out' }
+            navy: '#09214D', 'hero-tint': '#EBF3FE',
+            primary: '#004BB5', 'primary-container': '#1D63DC',
+            surface: '#FFFFFF', background: '#F7F9FB',
+            variant: '#DFE2F3', muted: '#424654'
+          }
         }
       }
     };
   </script>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600;700&family=Alata&family=Source+Code+Pro:wght@500;600&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500;600;700&family=Alata&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&display=block" rel="stylesheet">
   <style>
-    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    body { font-family: 'Alata', sans-serif; }
+    h1, h2, h3, .label { font-family: 'Instrument Sans', sans-serif; }
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1; overflow: hidden; vertical-align: middle; }
     [hidden] { display: none !important; }
-    html { scroll-behavior: smooth; }
   </style>
 </head>
-<body class="min-h-screen flex flex-col bg-light-background text-light-on-surface font-body antialiased">
+<body class="min-h-screen flex flex-col bg-background text-navy antialiased">
 
-  <header class="sticky top-0 z-40 bg-light-surface border-b border-light-surface-variant">
+  <header class="sticky top-0 z-40 bg-surface border-b border-variant">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
-      <a href="home.html" class="flex items-center gap-2.5 shrink-0">
-        <svg class="w-8 h-8 text-light-primary-container" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-          <path d="M4 7.5C4 6.4 4.9 5.5 6 5.5H13.5C14.9 5.5 16 6.6 16 8V25.5C15 24.5 13.7 24 12.2 24H6C4.9 24 4 23.1 4 22V7.5Z" fill="currentColor"></path>
-          <path d="M28 7.5C28 6.4 27.1 5.5 26 5.5H18.5C17.1 5.5 16 6.6 16 8V25.5C17 24.5 18.3 24 19.8 24H26C27.1 24 28 23.1 28 22V7.5Z" fill="#09214D"></path>
-          <path d="M7.5 10H12.5M7.5 14H12.5M19.5 10H24.5M19.5 14H24.5" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round"></path>
-        </svg>
-        <span class="font-headline text-title-lg text-navy">Apala Learning</span>
-      </a>
-
-      <nav aria-label="Main navigation" class="hidden md:flex items-center gap-6">
-        <a href="home.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-navy py-1 transition-colors duration-state-change">Home</a>
-        <a href="courses.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-navy py-1 transition-colors duration-state-change">Our Courses</a>
-        <a href="home.html#why-choose" class="font-label text-label-lg text-light-on-surface-variant hover:text-navy py-1 transition-colors duration-state-change">About Us</a>
-        <a href="home.html#footer-contact" class="font-label text-label-lg text-light-on-surface-variant hover:text-navy py-1 transition-colors duration-state-change">Contact</a>
-        <a href="profile.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-navy py-1 transition-colors duration-state-change">Profile</a>
+      <a href="home.html" class="font-bold text-xl text-navy">Apala Learning</a>
+      <nav class="flex items-center gap-4 sm:gap-6 text-sm label">
+        <a href="home.html" class="text-muted hover:text-navy">Home</a>
+        <a href="courses.html" class="text-muted hover:text-navy">Our Courses</a>
+        <a href="profile.html" class="text-muted hover:text-navy">Profile</a>
+        <a href="login.html" class="px-4 py-2 rounded-full bg-primary-container text-white">Login</a>
       </nav>
-
-      <div class="flex items-center gap-2.5 sm:gap-3">
-        <a href="login.html" class="hidden sm:inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-lg hover:bg-light-primary transition-colors duration-state-change">
-          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">person</span>
-          <span>Login</span>
-        </a>
-        <a href="register.html" class="hidden sm:inline-flex items-center justify-center px-4 py-2 rounded-full border border-light-primary text-light-primary bg-light-surface font-label text-label-lg hover:bg-hero-tint transition-colors duration-state-change">
-          <span>Sign Up</span>
-        </a>
-        <button id="mobile-menu-btn" type="button" aria-label="Toggle menu" aria-controls="mobile-menu" aria-expanded="false" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full text-navy hover:bg-hero-tint">
-          <span class="material-symbols-outlined">menu</span>
-        </button>
-      </div>
-    </div>
-
-    <div id="mobile-menu" hidden class="md:hidden border-t border-light-surface-variant bg-light-surface px-4 py-4 flex flex-col gap-3">
-      <a href="home.html" class="font-label text-label-lg text-navy py-1.5">Home</a>
-      <a href="courses.html" class="font-label text-label-lg text-navy py-1.5">Our Courses</a>
-      <a href="home.html#why-choose" class="font-label text-label-lg text-navy py-1.5">About Us</a>
-      <a href="home.html#footer-contact" class="font-label text-label-lg text-navy py-1.5">Contact</a>
-      <a href="profile.html" class="font-label text-label-lg text-navy py-1.5">Profile</a>
-      <div class="pt-2 flex items-center gap-3 border-t border-light-surface-variant">
-        <a href="login.html" class="flex-1 text-center px-4 py-2 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-lg">Login</a>
-        <a href="register.html" class="flex-1 text-center px-4 py-2 rounded-full border border-light-primary text-light-primary font-label text-label-lg">Sign Up</a>
-      </div>
     </div>
   </header>
 
   <main class="flex-1">
-    <section class="bg-hero-tint border-b border-light-surface-variant py-10">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
-        <div class="flex flex-col gap-2">
-          <nav aria-label="Breadcrumb" class="flex items-center gap-2 font-label text-label-md text-light-on-surface-variant">
-            <a href="home.html" class="hover:text-light-primary">Home</a>
-            <span>/</span>
-            <a href="courses.html#school" class="hover:text-light-primary">School Education</a>
-            <span>/</span>
-            <span class="text-navy">Class 8</span>
-          </nav>
-          <h1 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-navy">Class 8 Subjects</h1>
-          <p class="font-body text-body-lg text-light-on-surface-variant">Select any subject to open chapter-wise lessons, PDF notes, practice questions, and quizzes.</p>
-        </div>
-        <div class="flex items-center gap-2">
-          <a href="class8-subjects.html" aria-current="page" class="px-4 py-1.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md">Class 8</a>
-          <a href="class9-subjects.html" class="px-4 py-1.5 rounded-full bg-light-surface border border-light-surface-variant text-navy font-label text-label-md hover:border-light-primary-container">Class 9</a>
-          <a href="class10-subjects.html" class="px-4 py-1.5 rounded-full bg-light-surface border border-light-surface-variant text-navy font-label text-label-md hover:border-light-primary-container">Class 10</a>
-        </div>
+    <section class="bg-hero-tint border-b border-variant py-10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col gap-2">
+        <nav aria-label="Breadcrumb" id="breadcrumb" class="flex items-center gap-2 text-xs label text-muted">
+          <a href="home.html" class="hover:text-primary">Home</a><span>/</span>
+          <a href="courses.html#school" class="hover:text-primary">School Education</a><span>/</span>
+          <a href="class8.html" id="crumb-class" class="hover:text-primary">Class 8</a>
+          <span id="crumb-sep" hidden>/</span>
+          <span id="crumb-subject" class="text-navy" hidden></span>
+        </nav>
+        <h1 id="page-title" class="text-3xl font-bold">Class 8 Subjects</h1>
+        <p id="page-sub" class="text-muted">Select a subject to open video lectures, PDF notes and PPTs.</p>
       </div>
     </section>
 
-    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        <a href="class8-hindi.html" class="group bg-light-surface rounded-lg p-6 border border-light-surface-variant shadow-sm hover:border-light-primary-container hover:shadow-md transition-colors flex flex-col justify-between gap-5">
-          <div class="flex items-start justify-between gap-3">
-            <div class="w-12 h-12 rounded-lg bg-hero-tint text-light-primary-container flex items-center justify-center">
-              <span class="material-symbols-outlined">translate</span>
-            </div>
-            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">12 Chapters</span>
-          </div>
-          <div>
-            <h2 class="font-title text-title-lg text-navy">Hindi</h2>
-            <p class="font-body text-body-md text-light-on-surface-variant mt-1">Vasant Bhag 3 prose, poetry, and Vyakaran grammar modules.</p>
-          </div>
-          <div class="pt-3 border-t border-light-surface-variant flex items-center justify-between">
-            <span class="font-label text-label-lg text-light-primary">Open Chapters</span>
-            <span class="material-symbols-outlined text-light-primary">arrow_forward</span>
-          </div>
-        </a>
+    <!-- Subjects grid -->
+    <section id="subjects-view" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div id="subjects-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </section>
 
-        <a href="class8-english.html" class="group bg-light-surface rounded-lg p-6 border border-light-surface-variant shadow-sm hover:border-light-primary-container hover:shadow-md transition-colors flex flex-col justify-between gap-5">
-          <div class="flex items-start justify-between gap-3">
-            <div class="w-12 h-12 rounded-lg bg-hero-tint text-light-primary-container flex items-center justify-center">
-              <span class="material-symbols-outlined">menu_book</span>
-            </div>
-            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">10 Chapters</span>
-          </div>
-          <div>
-            <h2 class="font-title text-title-lg text-navy">English</h2>
-            <p class="font-body text-body-md text-light-on-surface-variant mt-1">Honeydew &amp; It So Happened literature, comprehension, and writing.</p>
-          </div>
-          <div class="pt-3 border-t border-light-surface-variant flex items-center justify-between">
-            <span class="font-label text-label-lg text-light-primary">Open Chapters</span>
-            <span class="material-symbols-outlined text-light-primary">arrow_forward</span>
-          </div>
-        </a>
+    <!-- Subject dashboard -->
+    <section id="dashboard-view" hidden class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col gap-6">
+      <div class="flex items-center justify-between gap-4">
+        <button id="back-btn" type="button" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-primary text-primary bg-surface text-sm label hover:bg-hero-tint">
+          <span class="material-symbols-outlined text-[18px]">arrow_back</span><span>All Subjects</span>
+        </button>
+        <div id="tabs" role="tablist" class="inline-flex gap-2 p-1.5 rounded-lg bg-surface border border-variant">
+          <button type="button" data-tab="videos" class="tab-btn px-4 py-2 rounded-md text-sm label">Video Lectures</button>
+          <button type="button" data-tab="pdfs" class="tab-btn px-4 py-2 rounded-md text-sm label">PDF Notes</button>
+          <button type="button" data-tab="ppts" class="tab-btn px-4 py-2 rounded-md text-sm label">PPTs</button>
+        </div>
+      </div>
 
-        <a href="class8-science.html" class="group bg-light-surface rounded-lg p-6 border border-light-surface-variant shadow-sm hover:border-light-primary-container hover:shadow-md transition-colors flex flex-col justify-between gap-5">
-          <div class="flex items-start justify-between gap-3">
-            <div class="w-12 h-12 rounded-lg bg-hero-tint text-light-primary-container flex items-center justify-center">
-              <span class="material-symbols-outlined">science</span>
-            </div>
-            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">13 Chapters</span>
-          </div>
-          <div>
-            <h2 class="font-title text-title-lg text-navy">Science</h2>
-            <p class="font-body text-body-md text-light-on-surface-variant mt-1">Crop Production, Microorganisms, Force, Light &amp; Chemical Effects.</p>
-          </div>
-          <div class="pt-3 border-t border-light-surface-variant flex items-center justify-between">
-            <span class="font-label text-label-lg text-light-primary">Open Chapters</span>
-            <span class="material-symbols-outlined text-light-primary">arrow_forward</span>
-          </div>
-        </a>
-
-        <a href="class8-mathematics.html" class="group bg-light-surface rounded-lg p-6 border border-light-surface-variant shadow-sm hover:border-light-primary-container hover:shadow-md transition-colors flex flex-col justify-between gap-5">
-          <div class="flex items-start justify-between gap-3">
-            <div class="w-12 h-12 rounded-lg bg-hero-tint text-light-primary-container flex items-center justify-center">
-              <span class="material-symbols-outlined">calculate</span>
-            </div>
-            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">13 Chapters</span>
-          </div>
-          <div>
-            <h2 class="font-title text-title-lg text-navy">Mathematics</h2>
-            <p class="font-body text-body-md text-light-on-surface-variant mt-1">Rational Numbers, Linear Equations, Mensuration &amp; Algebraic Identities.</p>
-          </div>
-          <div class="pt-3 border-t border-light-surface-variant flex items-center justify-between">
-            <span class="font-label text-label-lg text-light-primary">Open Chapters</span>
-            <span class="material-symbols-outlined text-light-primary">arrow_forward</span>
-          </div>
-        </a>
-
-        <a href="class8-social-science.html" class="group bg-light-surface rounded-lg p-6 border border-light-surface-variant shadow-sm hover:border-light-primary-container hover:shadow-md transition-colors flex flex-col justify-between gap-5">
-          <div class="flex items-start justify-between gap-3">
-            <div class="w-12 h-12 rounded-lg bg-hero-tint text-light-primary-container flex items-center justify-center">
-              <span class="material-symbols-outlined">public</span>
-            </div>
-            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">14 Chapters</span>
-          </div>
-          <div>
-            <h2 class="font-title text-title-lg text-navy">Social Science</h2>
-            <p class="font-body text-body-md text-light-on-surface-variant mt-1">Our Pasts III History, Resources &amp; Development, and Civics.</p>
-          </div>
-          <div class="pt-3 border-t border-light-surface-variant flex items-center justify-between">
-            <span class="font-label text-label-lg text-light-primary">Open Chapters</span>
-            <span class="material-symbols-outlined text-light-primary">arrow_forward</span>
-          </div>
-        </a>
-
-        <a href="class8-sanskrit.html" class="group bg-light-surface rounded-lg p-6 border border-light-surface-variant shadow-sm hover:border-light-primary-container hover:shadow-md transition-colors flex flex-col justify-between gap-5">
-          <div class="flex items-start justify-between gap-3">
-            <div class="w-12 h-12 rounded-lg bg-hero-tint text-light-primary-container flex items-center justify-center">
-              <span class="material-symbols-outlined">auto_stories</span>
-            </div>
-            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">10 Chapters</span>
-          </div>
-          <div>
-            <h2 class="font-title text-title-lg text-navy">Sanskrit</h2>
-            <p class="font-body text-body-md text-light-on-surface-variant mt-1">Ruchira Bhag 3 shlokas, translation notes, and Sandhi-Samas grammar.</p>
-          </div>
-          <div class="pt-3 border-t border-light-surface-variant flex items-center justify-between">
-            <span class="font-label text-label-lg text-light-primary">Open Chapters</span>
-            <span class="material-symbols-outlined text-light-primary">arrow_forward</span>
-          </div>
-        </a>
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <div id="player-box" class="lg:col-span-2 bg-surface rounded-lg border border-variant overflow-hidden">
+          <div id="player" class="aspect-video bg-navy/5 flex items-center justify-center text-muted">Select an item from the list</div>
+          <div class="p-4"><h2 id="player-title" class="text-xl font-bold"></h2></div>
+        </div>
+        <aside class="bg-surface rounded-lg border border-variant p-4 flex flex-col gap-3">
+          <h3 id="list-heading" class="font-bold text-lg"></h3>
+          <ul id="item-list" class="flex flex-col gap-2"></ul>
+          <p id="empty-msg" hidden class="text-muted text-sm">No content added yet. Add it from the admin panel.</p>
+        </aside>
       </div>
     </section>
   </main>
 
-  <footer id="footer-contact" class="bg-navy text-on-navy mt-auto">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
-      <div class="md:col-span-4 flex flex-col gap-2">
-        <span class="font-headline text-title-lg text-on-navy">Apala Learning</span>
-        <p class="font-body text-body-sm text-light-inverse-primary">Learn Anytime, Anywhere</p>
-      </div>
-      <div class="md:col-span-3 flex flex-col gap-2">
-        <h3 class="font-label text-label-lg text-on-navy">Quick Links</h3>
-        <div class="flex flex-col gap-1.5 font-body text-body-sm text-light-inverse-on-surface">
-          <a href="home.html" class="hover:underline">Home</a>
-          <a href="courses.html" class="hover:underline">Our Courses</a>
-          <a href="login.html" class="hover:underline">Login</a>
-          <a href="register.html" class="hover:underline">Sign Up</a>
-          <a href="profile.html" class="hover:underline">Profile</a>
-          <a href="forgot-password.html" class="hover:underline">Forgot Password</a>
-        </div>
-      </div>
-      <div class="md:col-span-3 flex flex-col gap-3">
-        <h3 class="font-label text-label-lg text-on-navy">Follow Us</h3>
-        <div class="flex items-center gap-3">
-          <a href="#youtube" aria-label="YouTube" class="w-9 h-9 rounded-full bg-light-primary-container text-on-navy flex items-center justify-center"><span class="material-symbols-outlined text-[18px]">smart_display</span></a>
-          <a href="#telegram" aria-label="Telegram" class="w-9 h-9 rounded-full bg-light-primary-container text-on-navy flex items-center justify-center"><span class="material-symbols-outlined text-[18px]">send</span></a>
-          <a href="#facebook" aria-label="Facebook" class="w-9 h-9 rounded-full bg-light-primary-container text-on-navy flex items-center justify-center"><span class="material-symbols-outlined text-[18px]">public</span></a>
-        </div>
-      </div>
-      <div class="md:col-span-2 md:border-l md:border-light-secondary md:pl-6 flex flex-col gap-1 font-body text-body-sm text-light-inverse-on-surface">
-        <span>© 2026 Apala Learning.</span>
-        <span>All Rights Reserved.</span>
-      </div>
+  <footer class="bg-navy text-white mt-auto">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row justify-between gap-2 text-sm">
+      <span class="font-bold">Apala Learning — Learn Anytime, Anywhere</span>
+      <span>© 2026 Apala Learning. All Rights Reserved.</span>
     </div>
   </footer>
 
   <script>
-    const menuBtn = document.getElementById('mobile-menu-btn');
-    const mobileMenu = document.getElementById('mobile-menu');
-    if (menuBtn && mobileMenu) {
-      const menuIcon = menuBtn.querySelector('.material-symbols-outlined');
-      const setMenu = (open) => {
-        if (open) {
-          mobileMenu.removeAttribute('hidden');
-        } else {
-          mobileMenu.setAttribute('hidden', '');
-        }
-        menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
-        if (menuIcon) menuIcon.textContent = open ? 'close' : 'menu';
-      };
-      menuBtn.addEventListener('click', () => setMenu(mobileMenu.hasAttribute('hidden')));
-      mobileMenu.querySelectorAll('a').forEach((link) => {
-        link.addEventListener('click', () => setMenu(false));
-      });
-      document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape') setMenu(false);
-      });
-      window.addEventListener('resize', () => {
-        if (window.innerWidth >= 768) setMenu(false);
-      });
+    // ---------- Content data ----------
+    // Shape your admin panel should save. Each item: { title, url }.
+    // Video url: YouTube link, Vimeo link or direct .mp4. PDF url: link to a .pdf. PPT url: link to .ppt/.pptx.
+    const FALLBACK_CONTENT = {
+      subjects: [
+        { id: 'hindi', name: 'Hindi', icon: 'translate', description: 'Vasant Bhag 3 prose, poetry and Vyakaran.',
+          videos: [{ title: 'Chapter 1 - Sample', url: '' }], pdfs: [], ppts: [] },
+        { id: 'english', name: 'English', icon: 'menu_book', description: 'Honeydew & It So Happened, comprehension and writing.',
+          videos: [], pdfs: [], ppts: [] },
+        { id: 'science', name: 'Science', icon: 'science', description: 'Crop Production, Microorganisms, Force, Light.',
+          videos: [], pdfs: [], ppts: [] },
+        { id: 'mathematics', name: 'Mathematics', icon: 'calculate', description: 'Rational Numbers, Linear Equations, Mensuration.',
+          videos: [], pdfs: [], ppts: [] },
+        { id: 'social-science', name: 'Social Science', icon: 'public', description: 'History, Resources & Development, Civics.',
+          videos: [], pdfs: [], ppts: [] },
+        { id: 'sanskrit', name: 'Sanskrit', icon: 'auto_stories', description: 'Ruchira Bhag 3 shlokas and Sandhi-Samas.',
+          videos: [], pdfs: [], ppts: [] }
+      ]
+    };
+
+    async function loadContent() {
+      const sources = ['/api/class8/content', 'class8-content.json'];
+      for (const src of sources) {
+        try {
+          const res = await fetch(src, { cache: 'no-store' });
+          if (res.ok) return await res.json();
+        } catch (e) { /* try next source */ }
+      }
+      return FALLBACK_CONTENT;
     }
+
+    // ---------- Helpers ----------
+    const $ = (id) => document.getElementById(id);
+    const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+    function embedFor(type, url) {
+      if (!url) return '<div class="aspect-video flex items-center justify-center text-muted">No file linked yet</div>';
+      if (type === 'videos') {
+        const yt = url.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/))([\w-]{11})/);
+        if (yt) return `<iframe class="w-full aspect-video" src="https://www.youtube.com/embed/${yt[1]}" allowfullscreen></iframe>`;
+        const vm = url.match(/vimeo\.com\/(\d+)/);
+        if (vm) return `<iframe class="w-full aspect-video" src="https://player.vimeo.com/video/${vm[1]}" allowfullscreen></iframe>`;
+        return `<video class="w-full aspect-video" controls src="${esc(url)}"></video>`;
+      }
+      if (type === 'pdfs') return `<iframe class="w-full" style="height:70vh" src="${esc(url)}"></iframe>`;
+      return `<iframe class="w-full" style="height:70vh" src="https://view.officeapps.live.com/op/embed.aspx?src=${encodeURIComponent(url)}"></iframe>`;
+    }
+
+    // ---------- State & views ----------
+    let DATA = { subjects: [] };
+    let current = { subject: null, tab: 'videos' };
+    const TAB_LABEL = { videos: 'Video Lectures', pdfs: 'PDF Notes', ppts: 'PPTs' };
+
+    function renderGrid() {
+      $('subjects-grid').innerHTML = DATA.subjects.map((s) => `
+        <a href="#${esc(s.id)}" class="group bg-surface rounded-lg p-6 border border-variant shadow-sm hover:border-primary-container hover:shadow-md transition flex flex-col justify-between gap-5">
+          <div class="flex items-start justify-between gap-3">
+            <div class="w-12 h-12 rounded-lg bg-hero-tint text-primary-container flex items-center justify-center">
+              <span class="material-symbols-outlined">${esc(s.icon || 'menu_book')}</span>
+            </div>
+            <span class="text-xs text-muted">${(s.videos||[]).length} videos • ${(s.pdfs||[]).length} PDFs • ${(s.ppts||[]).length} PPTs</span>
+          </div>
+          <div>
+            <h2 class="text-xl font-bold">${esc(s.name)}</h2>
+            <p class="text-sm text-muted mt-1">${esc(s.description)}</p>
+          </div>
+          <div class="pt-3 border-t border-variant flex items-center justify-between text-primary label">
+            <span>Open Dashboard</span><span class="material-symbols-outlined">arrow_forward</span>
+          </div>
+        </a>`).join('');
+    }
+
+    function renderList() {
+      const s = current.subject;
+      const items = s[current.tab] || [];
+      $('list-heading').textContent = TAB_LABEL[current.tab];
+      $('empty-msg').hidden = items.length > 0;
+      $('item-list').innerHTML = items.map((it, i) => `
+        <li><button type="button" data-i="${i}" class="item-btn w-full text-left px-3 py-2 rounded-md border border-variant hover:border-primary-container hover:bg-hero-tint text-sm">${esc(it.title)}</button></li>`).join('');
+      document.querySelectorAll('.tab-btn').forEach((b) => {
+        const on = b.dataset.tab === current.tab;
+        b.classList.toggle('bg-primary-container', on);
+        b.classList.toggle('text-white', on);
+        b.classList.toggle('text-muted', !on);
+      });
+      if (items.length) playItem(0); else { $('player').innerHTML = '<div class="aspect-video flex items-center justify-center text-muted">Nothing here yet</div>'; $('player-title').textContent = ''; }
+    }
+
+    function playItem(i) {
+      const it = (current.subject[current.tab] || [])[i];
+      if (!it) return;
+      $('player').innerHTML = embedFor(current.tab, it.url);
+      $('player-title').textContent = it.title;
+    }
+
+    function showSubject(id) {
+      const s = DATA.subjects.find((x) => x.id === id);
+      if (!s) return showGrid();
+      current = { subject: s, tab: 'videos' };
+      $('subjects-view').hidden = true;
+      $('dashboard-view').hidden = false;
+      $('page-title').textContent = 'Class 8 — ' + s.name;
+      $('page-sub').textContent = s.description || '';
+      $('crumb-sep').hidden = false;
+      $('crumb-subject').hidden = false;
+      $('crumb-subject').textContent = s.name;
+      renderList();
+    }
+
+    function showGrid() {
+      $('subjects-view').hidden = false;
+      $('dashboard-view').hidden = true;
+      $('page-title').textContent = 'Class 8 Subjects';
+      $('page-sub').textContent = 'Select a subject to open video lectures, PDF notes and PPTs.';
+      $('crumb-sep').hidden = true;
+      $('crumb-subject').hidden = true;
+    }
+
+    function route() {
+      const id = location.hash.replace('#', '');
+      if (id) showSubject(id); else showGrid();
+    }
+
+    document.addEventListener('click', (e) => {
+      const tab = e.target.closest('.tab-btn');
+      if (tab) { current.tab = tab.dataset.tab; renderList(); }
+      const item = e.target.closest('.item-btn');
+      if (item) playItem(Number(item.dataset.i));
+    });
+    $('back-btn').addEventListener('click', () => { location.hash = ''; });
+    window.addEventListener('hashchange', route);
+
+    loadContent().then((d) => { DATA = d; renderGrid(); route(); });
   </script>
 </body>
 </html>
