@@ -151,7 +151,7 @@
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-          <a href="register.html" class="bg-light-surface rounded-lg p-6 border border-light-surface-variant shadow-sm hover:border-light-primary-container hover:shadow-md transition-colors flex flex-col justify-between gap-4">
+          <a href="class8-subjects.html" class="bg-light-surface rounded-lg p-6 border border-light-surface-variant shadow-sm hover:border-light-primary-container hover:shadow-md transition-colors flex flex-col justify-between gap-4">
             <div class="flex items-center justify-between">
               <span class="px-3 py-1 rounded-full bg-hero-tint text-light-primary font-label text-label-md">Class 8</span>
               <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">6 Subjects • 72 Chapters</span>
@@ -161,12 +161,12 @@
               <p class="font-body text-body-md text-light-on-surface-variant mt-1">Hindi, English, Science, Mathematics, Social Science &amp; Sanskrit.</p>
             </div>
             <span class="inline-flex items-center gap-1.5 font-label text-label-lg text-light-primary">
-              <span>Enroll Now</span>
+              <span>View Subjects</span>
               <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
             </span>
           </a>
 
-          <a href="register.html" class="bg-light-surface rounded-lg p-6 border border-light-surface-variant shadow-sm hover:border-light-primary-container hover:shadow-md transition-colors flex flex-col justify-between gap-4">
+          <a href="class9-subjects.html" class="bg-light-surface rounded-lg p-6 border border-light-surface-variant shadow-sm hover:border-light-primary-container hover:shadow-md transition-colors flex flex-col justify-between gap-4">
             <div class="flex items-center justify-between">
               <span class="px-3 py-1 rounded-full bg-hero-tint text-light-primary font-label text-label-md">Class 9</span>
               <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">6 Subjects • 78 Chapters</span>
@@ -176,12 +176,12 @@
               <p class="font-body text-body-md text-light-on-surface-variant mt-1">Concept-first video lessons, NCERT solutions, and chapter quizzes.</p>
             </div>
             <span class="inline-flex items-center gap-1.5 font-label text-label-lg text-light-primary">
-              <span>Enroll Now</span>
+              <span>View Subjects</span>
               <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
             </span>
           </a>
 
-          <a href="register.html" class="bg-light-surface rounded-lg p-6 border border-light-surface-variant shadow-sm hover:border-light-primary-container hover:shadow-md transition-colors flex flex-col justify-between gap-4">
+          <a href="class10-subjects.html" class="bg-light-surface rounded-lg p-6 border border-light-surface-variant shadow-sm hover:border-light-primary-container hover:shadow-md transition-colors flex flex-col justify-between gap-4">
             <div class="flex items-center justify-between">
               <span class="px-3 py-1 rounded-full bg-hero-tint text-light-primary font-label text-label-md">Class 10</span>
               <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">6 Subjects • 84 Chapters</span>
@@ -191,7 +191,7 @@
               <p class="font-body text-body-md text-light-on-surface-variant mt-1">Board exam strategy, previous 10-year papers, and PDF revision notes.</p>
             </div>
             <span class="inline-flex items-center gap-1.5 font-label text-label-lg text-light-primary">
-              <span>Enroll Now</span>
+              <span>View Subjects</span>
               <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
             </span>
           </a>
@@ -323,7 +323,7 @@
       tab.addEventListener('click', () => applyFilter(tab.dataset.filter));
     });
 
-    // courses.html#school या courses.html#competitive खोलने पर वही सेक्शन दिखे
+    // Open only the matching section for courses.html#school or courses.html#competitive
     const hash = window.location.hash.replace('#', '');
     if (hash === 'school' || hash === 'competitive') {
       applyFilter(hash);
