@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Class 8 — Apala Learning</title>
+  <title>School Education — Apala Learning</title>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script>
     tailwind.config = {
@@ -32,39 +32,56 @@
 
   <header class="sticky top-0 z-40 bg-surface border-b border-variant">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
-      <a href="home.html" class="font-bold text-xl text-navy">Apala Learning</a>
-      <nav class="flex items-center gap-4 sm:gap-6 text-sm label">
+      <a href="home.html" class="font-bold text-xl text-navy shrink-0">Apala Learning</a>
+      <nav id="main-nav" class="hidden md:flex items-center gap-6 text-sm label">
         <a href="home.html" class="text-muted hover:text-navy">Home</a>
-        <a href="courses.html" class="text-muted hover:text-navy">Our Courses</a>
+        <a href="courses.html" class="text-primary border-b-2 border-primary py-1" aria-current="page">Our Courses</a>
         <a href="profile.html" class="text-muted hover:text-navy">Profile</a>
         <a href="login.html" class="px-4 py-2 rounded-full bg-primary-container text-white">Login</a>
       </nav>
+      <button id="menu-btn" type="button" aria-label="Menu" aria-expanded="false" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full text-navy hover:bg-hero-tint">
+        <span class="material-symbols-outlined">menu</span>
+      </button>
+    </div>
+    <div id="mobile-menu" hidden class="md:hidden border-t border-variant bg-surface px-4 py-3 flex flex-col gap-3 text-sm label">
+      <a href="home.html" class="text-muted">Home</a>
+      <a href="courses.html" class="text-primary">Our Courses</a>
+      <a href="profile.html" class="text-muted">Profile</a>
+      <a href="login.html" class="px-4 py-2 rounded-full bg-primary-container text-white text-center">Login</a>
     </div>
   </header>
 
   <main class="flex-1">
     <section class="bg-hero-tint border-b border-variant py-10">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col gap-2">
-        <nav aria-label="Breadcrumb" id="breadcrumb" class="flex items-center gap-2 text-xs label text-muted">
-          <a href="home.html" class="hover:text-primary">Home</a><span>/</span>
-          <a href="courses.html#school" class="hover:text-primary">School Education</a><span>/</span>
-          <a href="class8.html" id="crumb-class" class="hover:text-primary">Class 8</a>
-          <span id="crumb-sep" hidden>/</span>
-          <span id="crumb-subject" class="text-navy" hidden></span>
-        </nav>
-        <h1 id="page-title" class="text-3xl font-bold">Class 8 Subjects</h1>
-        <p id="page-sub" class="text-muted">Select a subject to open video lectures, PDF notes and PPTs.</p>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div class="flex flex-col gap-2">
+          <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-xs label text-muted">
+            <a href="home.html" class="hover:text-primary">Home</a><span>/</span>
+            <a href="courses.html#school" class="hover:text-primary">School Education</a><span>/</span>
+            <a href="#class8" id="crumb-class" class="hover:text-primary">Class 8</a>
+            <span id="crumb-sep" hidden>/</span>
+            <span id="crumb-subject" class="text-navy" hidden></span>
+          </nav>
+          <h1 id="page-title" class="text-3xl font-bold">Class 8 Subjects</h1>
+          <p id="page-sub" class="text-muted">Select a subject to open video lectures, PDF notes and PPTs.</p>
+        </div>
+        <div id="class-tabs" role="tablist" class="flex items-center gap-2">
+          <button type="button" role="tab" data-class="8" class="class-btn px-4 py-1.5 rounded-full border text-xs label">Class 8</button>
+          <button type="button" role="tab" data-class="9" class="class-btn px-4 py-1.5 rounded-full border text-xs label">Class 9</button>
+          <button type="button" role="tab" data-class="10" class="class-btn px-4 py-1.5 rounded-full border text-xs label">Class 10</button>
+        </div>
       </div>
     </section>
 
     <!-- Subjects grid -->
     <section id="subjects-view" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
       <div id="subjects-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      <p id="no-subjects" hidden class="text-muted">No subjects added for this class yet. Add them from the admin panel.</p>
     </section>
 
     <!-- Subject dashboard -->
     <section id="dashboard-view" hidden class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col gap-6">
-      <div class="flex items-center justify-between gap-4">
+      <div class="flex flex-wrap items-center justify-between gap-4">
         <button id="back-btn" type="button" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-primary text-primary bg-surface text-sm label hover:bg-hero-tint">
           <span class="material-symbols-outlined text-[18px]">arrow_back</span><span>All Subjects</span>
         </button>
@@ -78,7 +95,12 @@
       <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
         <div id="player-box" class="lg:col-span-2 bg-surface rounded-lg border border-variant overflow-hidden">
           <div id="player" class="aspect-video bg-navy/5 flex items-center justify-center text-muted">Select an item from the list</div>
-          <div class="p-4"><h2 id="player-title" class="text-xl font-bold"></h2></div>
+          <div class="p-4 flex flex-wrap items-center justify-between gap-3">
+            <h2 id="player-title" class="text-xl font-bold"></h2>
+            <a id="download-link" hidden download target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-primary-container text-white text-sm label">
+              <span class="material-symbols-outlined text-[18px]">download</span><span>Download</span>
+            </a>
+          </div>
         </div>
         <aside class="bg-surface rounded-lg border border-variant p-4 flex flex-col gap-3">
           <h3 id="list-heading" class="font-bold text-lg"></h3>
@@ -97,28 +119,26 @@
   </footer>
 
   <script>
-    // ---------- Content data ----------
-    // Shape your admin panel should save. Each item: { title, url }.
-    // Video url: YouTube link, Vimeo link or direct .mp4. PDF url: link to a .pdf. PPT url: link to .ppt/.pptx.
+    // ---------- Content data (admin panel saves this shape) ----------
+    // { classes: { "8": { subjects: [ {id, name, icon, description, videos:[{title,url}], pdfs:[...], ppts:[...]} ] }, "9": {...}, "10": {...} } }
+    // Video url: YouTube, Vimeo or direct .mp4. PDF url: link to .pdf. PPT url: link to .ppt/.pptx.
     const FALLBACK_CONTENT = {
-      subjects: [
-        { id: 'hindi', name: 'Hindi', icon: 'translate', description: 'Vasant Bhag 3 prose, poetry and Vyakaran.',
-          videos: [{ title: 'Chapter 1 - Sample', url: '' }], pdfs: [], ppts: [] },
-        { id: 'english', name: 'English', icon: 'menu_book', description: 'Honeydew & It So Happened, comprehension and writing.',
-          videos: [], pdfs: [], ppts: [] },
-        { id: 'science', name: 'Science', icon: 'science', description: 'Crop Production, Microorganisms, Force, Light.',
-          videos: [], pdfs: [], ppts: [] },
-        { id: 'mathematics', name: 'Mathematics', icon: 'calculate', description: 'Rational Numbers, Linear Equations, Mensuration.',
-          videos: [], pdfs: [], ppts: [] },
-        { id: 'social-science', name: 'Social Science', icon: 'public', description: 'History, Resources & Development, Civics.',
-          videos: [], pdfs: [], ppts: [] },
-        { id: 'sanskrit', name: 'Sanskrit', icon: 'auto_stories', description: 'Ruchira Bhag 3 shlokas and Sandhi-Samas.',
-          videos: [], pdfs: [], ppts: [] }
-      ]
+      classes: {
+        '8': { subjects: [
+          { id: 'hindi', name: 'Hindi', icon: 'translate', description: 'Vasant Bhag 3 prose, poetry and Vyakaran.', videos: [], pdfs: [], ppts: [] },
+          { id: 'english', name: 'English', icon: 'menu_book', description: 'Honeydew & It So Happened, comprehension and writing.', videos: [], pdfs: [], ppts: [] },
+          { id: 'science', name: 'Science', icon: 'science', description: 'Crop Production, Microorganisms, Force, Light.', videos: [], pdfs: [], ppts: [] },
+          { id: 'mathematics', name: 'Mathematics', icon: 'calculate', description: 'Rational Numbers, Linear Equations, Mensuration.', videos: [], pdfs: [], ppts: [] },
+          { id: 'social-science', name: 'Social Science', icon: 'public', description: 'History, Resources & Development, Civics.', videos: [], pdfs: [], ppts: [] },
+          { id: 'sanskrit', name: 'Sanskrit', icon: 'auto_stories', description: 'Ruchira Bhag 3 shlokas and Sandhi-Samas.', videos: [], pdfs: [], ppts: [] }
+        ] },
+        '9': { subjects: [] },
+        '10': { subjects: [] }
+      }
     };
 
     async function loadContent() {
-      const sources = ['/api/class8/content', 'class8-content.json'];
+      const sources = ['/api/school/content', 'school-content.json'];
       for (const src of sources) {
         try {
           const res = await fetch(src, { cache: 'no-store' });
@@ -146,13 +166,33 @@
     }
 
     // ---------- State & views ----------
-    let DATA = { subjects: [] };
-    let current = { subject: null, tab: 'videos' };
+    let DATA = { classes: {} };
+    let current = { cls: '8', subject: null, tab: 'videos' };
     const TAB_LABEL = { videos: 'Video Lectures', pdfs: 'PDF Notes', ppts: 'PPTs' };
+    const VALID_CLASSES = ['8', '9', '10'];
+
+    const subjectsOf = (cls) => ((DATA.classes || {})[cls] || {}).subjects || [];
+
+    function renderClassTabs() {
+      document.querySelectorAll('.class-btn').forEach((b) => {
+        const on = b.dataset.class === current.cls;
+        b.setAttribute('aria-selected', on);
+        b.classList.toggle('bg-primary-container', on);
+        b.classList.toggle('text-white', on);
+        b.classList.toggle('border-primary-container', on);
+        b.classList.toggle('bg-surface', !on);
+        b.classList.toggle('text-navy', !on);
+        b.classList.toggle('border-variant', !on);
+      });
+      $('crumb-class').textContent = 'Class ' + current.cls;
+      $('crumb-class').setAttribute('href', '#class' + current.cls);
+    }
 
     function renderGrid() {
-      $('subjects-grid').innerHTML = DATA.subjects.map((s) => `
-        <a href="#${esc(s.id)}" class="group bg-surface rounded-lg p-6 border border-variant shadow-sm hover:border-primary-container hover:shadow-md transition flex flex-col justify-between gap-5">
+      const list = subjectsOf(current.cls);
+      $('no-subjects').hidden = list.length > 0;
+      $('subjects-grid').innerHTML = list.map((s) => `
+        <a href="#class${current.cls}/${esc(s.id)}" class="group bg-surface rounded-lg p-6 border border-variant shadow-sm hover:border-primary-container hover:shadow-md transition flex flex-col justify-between gap-5">
           <div class="flex items-start justify-between gap-3">
             <div class="w-12 h-12 rounded-lg bg-hero-tint text-primary-container flex items-center justify-center">
               <span class="material-symbols-outlined">${esc(s.icon || 'menu_book')}</span>
@@ -182,7 +222,12 @@
         b.classList.toggle('text-white', on);
         b.classList.toggle('text-muted', !on);
       });
-      if (items.length) playItem(0); else { $('player').innerHTML = '<div class="aspect-video flex items-center justify-center text-muted">Nothing here yet</div>'; $('player-title').textContent = ''; }
+      if (items.length) playItem(0);
+      else {
+        $('player').innerHTML = '<div class="aspect-video flex items-center justify-center text-muted">Nothing here yet</div>';
+        $('player-title').textContent = '';
+        $('download-link').hidden = true;
+      }
     }
 
     function playItem(i) {
@@ -190,15 +235,19 @@
       if (!it) return;
       $('player').innerHTML = embedFor(current.tab, it.url);
       $('player-title').textContent = it.title;
+      const dl = $('download-link');
+      // Download button only for PDFs and PPTs
+      if (current.tab !== 'videos' && it.url) { dl.href = it.url; dl.hidden = false; } else { dl.hidden = true; }
     }
 
-    function showSubject(id) {
-      const s = DATA.subjects.find((x) => x.id === id);
-      if (!s) return showGrid();
-      current = { subject: s, tab: 'videos' };
+    function showSubject(cls, id) {
+      const s = subjectsOf(cls).find((x) => x.id === id);
+      if (!s) return showGrid(cls);
+      current = { cls, subject: s, tab: 'videos' };
+      renderClassTabs();
       $('subjects-view').hidden = true;
       $('dashboard-view').hidden = false;
-      $('page-title').textContent = 'Class 8 — ' + s.name;
+      $('page-title').textContent = 'Class ' + cls + ' — ' + s.name;
       $('page-sub').textContent = s.description || '';
       $('crumb-sep').hidden = false;
       $('crumb-subject').hidden = false;
@@ -206,30 +255,42 @@
       renderList();
     }
 
-    function showGrid() {
+    function showGrid(cls) {
+      current = { cls, subject: null, tab: 'videos' };
+      renderClassTabs();
+      renderGrid();
       $('subjects-view').hidden = false;
       $('dashboard-view').hidden = true;
-      $('page-title').textContent = 'Class 8 Subjects';
+      $('page-title').textContent = 'Class ' + cls + ' Subjects';
       $('page-sub').textContent = 'Select a subject to open video lectures, PDF notes and PPTs.';
       $('crumb-sep').hidden = true;
       $('crumb-subject').hidden = true;
     }
 
+    // Routes: #class8, #class9, #class10, #class8/science
     function route() {
-      const id = location.hash.replace('#', '');
-      if (id) showSubject(id); else showGrid();
+      const m = location.hash.replace('#', '').match(/^class(\d+)(?:\/(.+))?$/);
+      const cls = m && VALID_CLASSES.includes(m[1]) ? m[1] : '8';
+      if (m && m[2]) showSubject(cls, decodeURIComponent(m[2])); else showGrid(cls);
     }
 
     document.addEventListener('click', (e) => {
+      const cb = e.target.closest('.class-btn');
+      if (cb) { location.hash = 'class' + cb.dataset.class; return; }
       const tab = e.target.closest('.tab-btn');
-      if (tab) { current.tab = tab.dataset.tab; renderList(); }
+      if (tab) { current.tab = tab.dataset.tab; renderList(); return; }
       const item = e.target.closest('.item-btn');
       if (item) playItem(Number(item.dataset.i));
     });
-    $('back-btn').addEventListener('click', () => { location.hash = ''; });
+    $('back-btn').addEventListener('click', () => { location.hash = 'class' + current.cls; });
+    $('menu-btn').addEventListener('click', () => {
+      const open = $('mobile-menu').hidden;
+      $('mobile-menu').hidden = !open;
+      $('menu-btn').setAttribute('aria-expanded', String(open));
+    });
     window.addEventListener('hashchange', route);
 
-    loadContent().then((d) => { DATA = d; renderGrid(); route(); });
+    loadContent().then((d) => { DATA = d; route(); });
   </script>
 </body>
 </html>
